@@ -42,8 +42,73 @@ e pergunta pro vento: De onde é que eu vim?
 O vento só sopra. Não tem resposta.
 Mas ergue poeira, revolve o quintal
 de um mundo que nunca lhe deu certidão,
-só estradas sem placa, só noite sem sal."""
+só estradas sem placa, só noite sem sal.
 
+
+
+Ele senta num banco de praça estrangeira,
+rosto lavado de lua e com fé.
+Dentro do peito, um buraco que cresce
+cada vez que uma casa acende um café.
+
+Por que doeu, se nunca tive ninho?
+Por que busco colo, se nunca me dei?
+Os ventos do acaso o empurram sozinho
+como um barco que nunca atracou.
+
+E a resposta é um eco sem parede:
+não se sofre por falta de chão,
+mas por dentro saber, mesmo sem saber,
+que se é feito de espuma e de um vago trovão.
+
+Ele chora. Mas o pranto não molha
+o asfalto. Evapora. Vira névoa, talvez.
+E o menino segue, sem nunca saber
+se a saudade que tem é de algo que nunca fez.
+
+Só o que lhe dá um pouco de paz de espírito quando está tocando a sua velha harmônica que ganhou em um sonho de seu pai.
+Compondo músicas aleatórias que vêm e vão na sua cabeça como a sua vida sem o porquê e nem a razão; então deitado olhando o céu nublado dá o tom em Ré no instrumento de mão e canta:
+
+Eu sou apenas um pássaro de olhos vermelhos e penas azuis andando, andando apressado em mundos escuros em busca da luz
+
+O mundo é vento, e ele é o eco.
+A harmônica repousa na palma da mão.
+Ele sopra um ré – a nota mais pura –
+e o céu nublado vira um clarão.
+Cantando novamente em diferente versão:
+
+“Eu sou apenas um pássaro de olhos vermelhos,
+penas azuis que o tempo molhou.
+Ando apressado por mundos escuros,
+em busca da luz que nunca encontrou.”
+
+A música vem sem pedir licença,
+como a chuva que insiste em molhar o que já está molhado.
+Cada nota é uma esquina sem placa,
+cada verso, um beco sem ter sido andado.
+
+Ele não quer saber de onde vieram as notas,
+nem por que o ré dói tão certo no peito.
+Só quer que a melodia dure
+o tempo de um soluço perfeito.
+
+E deitado às margens do asfalto, a harmônica nos lábios,
+os olhos fechados sobre o céu que não clareia,
+ele se sente, enfim, sem perguntas.
+Um pássaro azul que a noite nomeia.
+
+“Não tenho ninho, não tenho rota,
+mas tenho essa nota que o vento não leva.
+Sou o andarilho que a própria fuga aprova:
+quem busca a luz já é um pouco de treva.”
+
+O relâmpago e trovão não vêm mais.
+A tempestade se vai.
+Só um silêncio manso.
+E ele toca até o último acorde sumir.
+Não há paz mais funda que a de quem aceita:
+não saber é também existir.
+"""
 @app.route('/')
 def livro():
     texto_html = TEXTO.replace("\n\n", "</p><p>").replace("\n", "<br>")
