@@ -4,14 +4,14 @@ app = Flask(__name__)
 TEXTO = """
 <html>
 <head><meta charset="utf-8"></head>
-<body style="font-family:Arial; padding:20px;">
+<body style="font-family:Arial; padding:20px; text-align:center;">
 
 <h1>O MENINO-VENTO</h1>
 
 <button onclick="lerTexto()" style="padding:15px; font-size:18px; background:#FFD700; border:none; border-radius:10px;">🔊 Ouvir Capítulo</button>
 <button onclick="pararTexto()" style="padding:15px; font-size:18px; border-radius:10px;">⏹️ Parar</button>
 
-<div id="conteudo">
+<div id="conteudo" style="text-align:left; margin-top:20px;">
 <p>No chão do mundo, sem relógio ou nome, um menino-vento que ninguém batizou.</p>
 <p>Ele via o mundo lá de dentro, de onde nenhum olhar alcança.</p>
 </div>
@@ -33,17 +33,13 @@ function pararTexto() {
 </body>
 </html>
 """
-function lerTexto() {
-  let texto = document.body.innerText;
-  let fala = new SpeechSynthesisUtterance(texto);
-  fala.lang = 'pt-BR';
-  fala.rate = 0.9;
-  window.speechSynthesis.speak(fala);
-}
-function pararTexto() {
-  window.speechSynthesis.cancel();
-}
-</script>
+
+@app.route("/")
+def home():
+    return TEXTO
+
+if __name__ == "__main__":
+    app.run(host="0.0.0.0", port=10000)
 TEXTO = """No chão do mundo, sem relógio ou nome,
 um menino-vento que ninguém batizou.
 Suas pegadas não guardam a sombra,
