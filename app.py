@@ -1,0 +1,73 @@
+from flask import Flask, send_from_directory
+import os
+app = Flask(__name__)
+
+TEXTO = """No chão do mundo, sem relógio ou nome,
+um menino-vento que ninguém batizou.
+Suas pegadas não guardam a sombra,
+seu passado é um campo que nunca florou.
+
+Acordou vivo num dia sem data,
+mãos pequenas na grama, o céu cor de anil.
+Uma rosa branca tremia no orvalho
+como um segredo pronto a se abrir.
+
+Foi tocar na pétala – um gesto apenas –
+quando o céu se rasgou em trovão primordial.
+Não era raiva, mas uma lei mais antiga:
+“Não colhas, menino, essa flor imortal.”
+
+Desde então vaga entre becos e estradas,
+traz na palma a lembrança de um quase prazer.
+Não envelhece, não fixa morada,
+cada cidade o vê nascer e morrer.
+
+Dizem que os ventos o trazem à noite,
+que seu choro é a chuva sem explicação.
+Ele só sabe que o tempo não passa,
+e que a rosa branca ainda cresce em vão.
+
+Sem mãe, sem berço, sem primeiro grito,
+apenas o trovão como um pai.
+Caminha o mundo num loop infinito:
+o garoto que nunca pôde, enfim, desabrochar.
+
+Ele não entende por que sofre por não saber de onde veio ou pra onde o tem e os ventos do acaso vão lhe levar.
+
+O menino para no meio da ponte,
+sob um céu que não é seu nem de ninguém.
+Olha o rio levar folhas e horas
+e pergunta pro vento: de onde é que eu vim?
+
+O vento só sopra. Não tem resposta.
+Mas ergue poeira, revolve o quintal
+de um mundo que nunca lhe deu certidão,
+só estradas sem placa, só noite sem sal."""
+
+@app.route('/')
+def livro():
+    texto_html = TEXTO.replace("\n\n", "</p><p>").replace("\n", "<br>")
+    # acha a primeira imagem da pasta
+    imgs = [f for f in os.listdir('.') if f.lower().endswith(('.jpg','.jpeg','.png','.webp'))]
+    img = imgs[0] if imgs else ""
+    return f"""
+    <html><head><meta name='viewport' content='width=device-width, initial-scale=1'>
+    <style>
+    body{{background:#0a0a12;color:#f5f0e6;font-family:Georgia,serif;margin:0;padding:0}}
+    .capa{{width:100%;display:block}}
+    .livro{{max-width:650px;margin:auto;padding:30px 22px 60px}}
+    h1{{font-size:32px;text-align:center;letter-spacing:2px;margin:10px 0 2px}}
+    .sub{{text-align:center;color:#ff4d4d;letter-spacing:3px;font-size:12px;margin-bottom:30px}}
+    p{{font-size:19px;line-height:1.8;text-align:left;margin-bottom:26px}}
+    .fim{{text-align:center;margin-top:40px;color:#888;font-size:14px}}
+    </style></head><body>
+    <img class='capa' src='/{img}'>
+    <div class='livro'><h1>O MENINO-VENTO</h1><div class='sub'>KENNEDY FROTA • CAPÍTULO 1</div>
+    <p>{texto_html}</p>
+    <div class='fim'>— continua —</div></div></body></html>
+    """
+@app.route('/<path:nome>')
+def arquivo(nome):
+    return send_from_directory('.', nome)
+if __name__ == '__main__':
+    app.run(host='0.0.0.0', port=5000)
