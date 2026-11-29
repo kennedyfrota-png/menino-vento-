@@ -15,27 +15,7 @@ TEXTO = """
 <p>Ele via o mundo lá de dentro, de onde nenhum olhar alcança.</p>
 </div>
 
-<script>
-function lerTexto() {
-  window.speechSynthesis.cancel();
-  let texto = document.getElementById('conteudo').innerText;
-  let fala = new SpeechSynthesisUtterance(texto);
-  fala.lang = 'pt-BR';
-  fala.rate = 0.9;
-  window.speechSynthesis.speak(fala);
-}
-function pararTexto() {
-  window.speechSynthesis.cancel();
-}
-</script>
-
-</body>
-</html>
-"""
-
-@app.route("/")
-def home():
-    return TEXTO
+TEXTO
 
 if __name__ == "__main__":
     app.run(host="0.0.0.0", port=10000)
