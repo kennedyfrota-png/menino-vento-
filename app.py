@@ -1,24 +1,8 @@
-from flask import Flask
+import os
+from flask import Flask, send_from_directory
+
 app = Flask(__name__)
 
-TEXTO = """
-<html>
-<head><meta charset="utf-8"></head>
-<body style="font-family:Arial; padding:20px; text-align:center;">
-
-<h1>O MENINO-VENTO</h1>
-
-
-
-<div id="conteudo" style="text-align:left; margin-top:20px;">
-<p>No chão do mundo, sem relógio ou nome, um menino-vento que ninguém batizou.</p>
-<p>Ele via o mundo lá de dentro, de onde nenhum olhar alcança.</p>
-</div>
-
-TEXTO
-
-if __name__ == "__main__":
-    app.run(host="0.0.0.0", port=10000)
 TEXTO = """No chão do mundo, sem relógio ou nome,
 um menino-vento que ninguém batizou.
 Suas pegadas não guardam a sombra,
@@ -60,8 +44,6 @@ O vento só sopra. Não tem resposta.
 Mas ergue poeira, revolve o quintal
 de um mundo que nunca lhe deu certidão,
 só estradas sem placa, só noite sem sal.
-
-
 
 Ele senta num banco de praça estrangeira,
 rosto lavado de lua e com fé.
@@ -126,10 +108,10 @@ E ele toca até o último acorde sumir.
 Não há paz mais funda que a de quem aceita:
 não saber é também existir.
 """
+
 @app.route('/')
 def livro():
     texto_html = TEXTO.replace("\n\n", "</p><p>").replace("\n", "<br>")
-    # acha a primeira imagem da pasta
     imgs = [f for f in os.listdir('.') if f.lower().endswith(('.jpg','.jpeg','.png','.webp'))]
     img = imgs[0] if imgs else ""
     return f"""
@@ -148,8 +130,11 @@ def livro():
     <p>{texto_html}</p>
     <div class='fim'>— continua —</div></div></body></html>
     """
+
 @app.route('/<path:nome>')
 def arquivo(nome):
     return send_from_directory('.', nome)
+
 if __name__ == '__main__':
-    app.run(host='0.0.0.0', port=5000)
+    port = int(os.environ.get('PORT', 10000))
+    app.run(host='0.0.0.0', port=port)
