@@ -8,8 +8,7 @@ TEXTO = """
 
 <h1>O MENINO-VENTO</h1>
 
-<button onclick="lerTexto()" style="padding:15px; font-size:18px; background:#FFD700; border:none; border-radius:10px;">🔊 Ouvir Capítulo</button>
-<button onclick="pararTexto()" style="padding:15px; font-size:18px; border-radius:10px;">⏹️ Parar</button>
+
 
 <div id="conteudo" style="text-align:left; margin-top:20px;">
 <p>No chão do mundo, sem relógio ou nome, um menino-vento que ninguém batizou.</p>
