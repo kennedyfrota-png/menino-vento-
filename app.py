@@ -1,7 +1,21 @@
 from flask import Flask, send_from_directory
 import os
 app = Flask(__name__)
+<button onclick="lerTexto()" style="padding:12px; font-size:18px; border-radius:10px; background:#FFD700; border:none;">🔊 Ouvir Capítulo</button>
+<button onclick="pararTexto()" style="padding:12px; font-size:18px; border-radius:10px;">⏹️ Parar</button>
 
+<script>
+function lerTexto() {
+  let texto = document.body.innerText;
+  let fala = new SpeechSynthesisUtterance(texto);
+  fala.lang = 'pt-BR';
+  fala.rate = 0.9;
+  window.speechSynthesis.speak(fala);
+}
+function pararTexto() {
+  window.speechSynthesis.cancel();
+}
+</script>
 TEXTO = """No chão do mundo, sem relógio ou nome,
 um menino-vento que ninguém batizou.
 Suas pegadas não guardam a sombra,
