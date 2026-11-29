@@ -49,7 +49,7 @@ apenas o trovão como um pai.
 Caminha o mundo num loop infinito:
 o garoto que nunca pôde, enfim, desabrochar.
 
-Ele não entende por que sofre por não saber de onde veio ou para onde vai,e os ventos do acaso vão lhe levar.
+Ele não entende por que sofre por não saber de onde veio ou para onde vai, e os ventos do acaso vão lhe levar.
 
 O menino para no meio da ponte,
 sob um céu que não é seu nem de ninguém.
@@ -90,7 +90,7 @@ Eu sou apenas um pássaro de olhos vermelhos e penas azuis andando, andando apre
 
 O mundo é vento, e ele é o eco.
 A harmônica repousa na palma da mão.
-Ele sopra um ré – a nota mais pura –
+Ele sopra um Ré – a nota mais pura –
 e o céu nublado vira um clarão.
 Cantando novamente em diferente versão:
 
