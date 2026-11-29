@@ -32,12 +32,12 @@ apenas o trovão como um pai.
 Caminha o mundo num loop infinito:
 o garoto que nunca pôde, enfim, desabrochar.
 
-Ele não entende por que sofre por não saber de onde veio ou pra onde o tem e os ventos do acaso vão lhe levar.
+Ele não entende por que sofre por não saber de onde veio ou para onde vai,e os ventos do acaso vão lhe levar.
 
 O menino para no meio da ponte,
 sob um céu que não é seu nem de ninguém.
 Olha o rio levar folhas e horas
-e pergunta pro vento: de onde é que eu vim?
+e pergunta pro vento: De onde é que eu vim?
 
 O vento só sopra. Não tem resposta.
 Mas ergue poeira, revolve o quintal
