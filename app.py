@@ -1,10 +1,38 @@
-from flask import Flask, send_from_directory
-import os
+from flask import Flask
 app = Flask(__name__)
-<button onclick="lerTexto()" style="padding:12px; font-size:18px; border-radius:10px; background:#FFD700; border:none;">🔊 Ouvir Capítulo</button>
-<button onclick="pararTexto()" style="padding:12px; font-size:18px; border-radius:10px;">⏹️ Parar</button>
+
+TEXTO = """
+<html>
+<head><meta charset="utf-8"></head>
+<body style="font-family:Arial; padding:20px;">
+
+<h1>O MENINO-VENTO</h1>
+
+<button onclick="lerTexto()" style="padding:15px; font-size:18px; background:#FFD700; border:none; border-radius:10px;">🔊 Ouvir Capítulo</button>
+<button onclick="pararTexto()" style="padding:15px; font-size:18px; border-radius:10px;">⏹️ Parar</button>
+
+<div id="conteudo">
+<p>No chão do mundo, sem relógio ou nome, um menino-vento que ninguém batizou.</p>
+<p>Ele via o mundo lá de dentro, de onde nenhum olhar alcança.</p>
+</div>
 
 <script>
+function lerTexto() {
+  window.speechSynthesis.cancel();
+  let texto = document.getElementById('conteudo').innerText;
+  let fala = new SpeechSynthesisUtterance(texto);
+  fala.lang = 'pt-BR';
+  fala.rate = 0.9;
+  window.speechSynthesis.speak(fala);
+}
+function pararTexto() {
+  window.speechSynthesis.cancel();
+}
+</script>
+
+</body>
+</html>
+"""
 function lerTexto() {
   let texto = document.body.innerText;
   let fala = new SpeechSynthesisUtterance(texto);
