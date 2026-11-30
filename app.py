@@ -87,7 +87,7 @@ Cada nota é uma esquina sem placa,
 cada verso, um beco sem ter sido andado.
 
 Ele não quer saber de onde vieram as notas,
-nem por que o ré dói tão certo no peito.
+nem por que o Ré dói tão certo no peito.
 Só quer que a melodia dure
 o tempo de um soluço perfeito.
 
