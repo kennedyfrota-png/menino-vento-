@@ -5,11 +5,11 @@ app = Flask(__name__)
 
 TEXTO = """No chão do mundo, sem relógio ou nome,
 um menino-vento que ninguém batizou.
-Suas pegadas não guardam a sombra,
+Suas pegadas não guardam  sombras,
 seu passado é um campo que nunca florou.
 
 Acordou vivo num dia sem data,
-mãos pequenas na grama, o céu cor de anil.
+mãos pequenas na grama, o céu cor de anil negro.
 Uma rosa branca tremia no orvalho
 como um segredo pronto a se abrir.
 
