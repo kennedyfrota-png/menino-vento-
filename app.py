@@ -112,27 +112,98 @@ não saber é também existir.
 @app.route('/')
 def livro():
     texto_html = TEXTO.replace("\n\n", "</p><p>").replace("\n", "<br>")
-    imgs = [f for f in os.listdir('.') if f.lower().endswith(('.jpg','.jpeg','.png','.webp'))]
-    img = imgs[0] if imgs else ""
+    img_tag = ""
+    if os.path.exists("capa.jpg"):
+        img_tag = "<img class='capa' src='/capa.jpg'>"
     return f"""
-    <html><head><meta name='viewport' content='width=device-width, initial-scale=1'>
+    <html><head><meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
     <style>
-    body{{background:#0a0a12;color:#f5f0e6;font-family:Georgia,serif;margin:0;padding:0}}
+    body{{background:#0a0a12;color:#f5f0e6;font-family:Georgia,serif;margin:0;padding:0;padding-top:70px}}
     .capa{{width:100%;display:block}}
-    .livro{{max-width:650px;margin:auto;padding:30px 22px 60px}}
+    .livro{{max-width:650px;margin:auto;padding:20px 22px 60px}}
     h1{{font-size:32px;text-align:center;letter-spacing:2px;margin:10px 0 2px}}
     .sub{{text-align:center;color:#ff4d4d;letter-spacing:3px;font-size:12px;margin-bottom:30px}}
     p{{font-size:19px;line-height:1.8;text-align:left;margin-bottom:26px}}
     .fim{{text-align:center;margin-top:40px;color:#888;font-size:14px}}
+    .topbar{{position:fixed;top:0;left:0;right:0;z-index:999;background:#14142a;border-bottom:1px solid #333;display:flex;align-items:center;justify-content:space-between;padding:8px 10px;gap:8px}}
+    .topbar button{{border:none;cursor:pointer;border-radius:999px;color:white;font-weight:bold}}
+    .btn-vol{{background:#2a2a3e;width:52px;height:52px;font-size:22px}}
+    .btn-play{{background:#ff4d4d;width:72px;height:72px;font-size:28px;box-shadow:0 0 15px #ff4d4d88}}
+    .vol-info{{text-align:center;flex:1}}
+    .vol-info b{{font-size:13px}}
+    .vol-info div{{font-size:11px;color:#aaa}}
     </style></head><body>
-    <img class='capa' src='/{img}'>
+    <div class='topbar'>
+      <button class='btn-vol' onclick='volumeMenos()'>🔉 -</button>
+      <div class='vol-info'>
+        <b>🤖 ROBÔ LEITOR</b>
+        <div>Volume: <span id='volTxt'>100%</span> • ENTER = play/pausa</div>
+        <div id='status' style='color:#00ffcc'>Parado</div>
+      </div>
+      <button class='btn-play' id='btnPlay' onclick='tocarOuPausar()'>▶</button>
+      <button class='btn-vol' onclick='volumeMais()'>🔊 +</button>
+    </div>
+    {img_tag}
     <div class='livro'><h1>O MENINO-VENTO</h1><div class='sub'>KENNEDY FROTA • CAPÍTULO 1</div>
-    <p>{texto_html}</p>
-    <div class='fim'>— continua —</div></div></body></html>
+    <p id='textoLivro'>{texto_html}</p>
+    <div class='fim'>— continua —</div></div>
+    <script>
+    let volumeAtual = 1.0;
+    let utteranceAtual = null;
+    function atualizarVolume() {{
+      document.getElementById('volTxt').innerText = Math.round(volumeAtual * 100) + '%';
+    }}
+    function volumeMenos() {{
+      volumeAtual = Math.max(0.1, volumeAtual - 0.2);
+      atualizarVolume();
+      document.getElementById('status').innerText = 'Volume: ' + Math.round(volumeAtual*100) + '%';
+    }}
+    function volumeMais() {{
+      volumeAtual = Math.min(1, volumeAtual + 0.2);
+      atualizarVolume();
+      document.getElementById('status').innerText = 'Volume: ' + Math.round(volumeAtual*100) + '%';
+    }}
+    function tocarOuPausar() {{
+      if (window.speechSynthesis.speaking && !window.speechSynthesis.paused) {{
+        window.speechSynthesis.pause();
+        document.getElementById('btnPlay').innerText = '▶';
+        document.getElementById('status').innerText = 'Pausado';
+      }} else if (window.speechSynthesis.paused) {{
+        window.speechSynthesis.resume();
+        document.getElementById('btnPlay').innerText = '⏸';
+        document.getElementById('status').innerText = 'Tocando... 🤖';
+      }} else {{
+        window.speechSynthesis.cancel();
+        utteranceAtual = new SpeechSynthesisUtterance(document.getElementById('textoLivro').innerText);
+        utteranceAtual.lang = 'pt-BR';
+        utteranceAtual.rate = 1.05;
+        utteranceAtual.pitch = 0.2;
+        utteranceAtual.volume = volumeAtual;
+        let vozes = window.speechSynthesis.getVoices();
+        let v = vozes.find(x => x.lang.includes('pt-BR')) || vozes.find(x => x.lang.includes('pt'));
+        if (v) utteranceAtual.voice = v;
+        utteranceAtual.onend = () => {{ document.getElementById('btnPlay').innerText = '▶'; document.getElementById('status').innerText = 'Fim. Curtiu? Manda pra alguém.'; }};
+        window.speechSynthesis.speak(utteranceAtual);
+        document.getElementById('btnPlay').innerText = '⏸';
+        document.getElementById('status').innerText = 'Tocando... 🤖';
+      }}
+    }}
+    document.addEventListener('keydown', function(e) {{
+      if (e.key === 'Enter') {{ e.preventDefault(); tocarOuPausar(); }}
+      if (e.key === 'ArrowLeft') {{ e.preventDefault(); volumeMenos(); }}
+      if (e.key === 'ArrowRight') {{ e.preventDefault(); volumeMais(); }}
+    }});
+    </script>
+    </body></html>
     """
 
 @app.route('/<path:nome>')
 def arquivo(nome):
+    if not nome.lower().endswith(('.jpg', '.jpeg', '.png', '.webp')):
+        return "Não encontrado", 404
+    if ".." in nome or nome.startswith("/"):
+        return "Não encontrado", 404
     return send_from_directory('.', nome)
 
 if __name__ == '__main__':
