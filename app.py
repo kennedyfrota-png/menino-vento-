@@ -120,40 +120,40 @@ def livro():
     <meta name='viewport' content='width=device-width, initial-scale=1'>
     <title>Voz do Vento - O Menino-Vento</title>
     <style>
-    body{{background:#0a0a12;color:#f5f0e6;font-family:Georgia,serif;margin:0;padding:0;padding-top:80px}}
+    body{{background:#0a0a12;color:#f5f0e6;font-family:Georgia,serif;margin:0;padding:0;padding-top:86px}}
     .capa{{width:100%;max-width:650px;display:block;margin:0 auto;border-radius:12px}}
-    .livro{{max-width:650px;margin:auto;padding:20px 22px 10px}}
+    .livro{{max-width:650px;margin:auto;padding:20px 22px 60px}}
     h1{{font-size:34px;text-align:center;letter-spacing:2px;margin:10px 0 2px}}
     .sub{{text-align:center;color:#ff4d4d;letter-spacing:3px;font-size:12px;margin-bottom:2px}}
     .marca{{text-align:center;color:#aaa;letter-spacing:4px;font-size:11px;margin-bottom:10px}}
     p{{font-size:19px;line-height:1.8;text-align:left;margin-bottom:26px}}
-    .topbar{{position:fixed;top:0;left:0;right:0;z-index:999;background:#111;display:flex;align-items:center;justify-content:center;gap:18px;padding:10px 0;border-bottom:1px solid #222}}
+    /* BARRA DE CIMA - TUDO JUNTO */
+    .topbar{{position:fixed;top:0;left:0;right:0;z-index:999;background:#111;display:flex;align-items:center;justify-content:center;gap:10px;padding:10px 6px;border-bottom:1px solid #222}}
     .topbar button{{border:none;cursor:pointer;border-radius:50%;color:white;background:#222}}
-    .btn-vol{{width:54px;height:54px;font-size:26px;font-weight:bold}}
-    .btn-play{{width:68px;height:68px;font-size:30px;background:#ff4d4d !important;box-shadow:0 0 12px #ff4d4d55}}
+    .btn-vol{{width:50px;height:50px;font-size:24px;font-weight:bold}}
+    .btn-play{{width:64px;height:64px;font-size:28px;background:#ff4d4d !important;box-shadow:0 0 12px #ff4d4d55}}
+    .btn-pag{{width:50px;height:50px;font-size:20px;background:#333 !important}}
+    .btn-pag:disabled{{opacity:0.3}}
     .separador{{height:3px;background:linear-gradient(90deg,transparent,#ff4d4d,transparent);margin:15px auto 20px;max-width:650px}}
     .titulo-area{{max-width:650px;margin:auto;padding:10px 20px 0;text-align:center}}
-    .insta{{text-align:center;margin:20px 0 0;font-size:14px;color:#aaa}}
-    .insta a{{color:#ff4d4d;text-decoration:none;font-weight:bold}}
-    .paginador{{display:flex;align-items:center;justify-content:space-between;max-width:650px;margin:10px auto 40px;padding:0 20px;gap:10px}}
-    .paginador button{{background:#222;color:white;border:1px solid #333;padding:14px 18px;border-radius:999px;font-size:15px;font-weight:bold;cursor:pointer}}
-    .paginador button:disabled{{opacity:0.3}}
-    .paginador .prox{{background:#ff4d4d;border-color:#ff4d4d}}
-    .pagina-info{{text-align:center;font-size:14px;color:#aaa}}
+    .pagina-info{{text-align:center;font-size:14px;color:#aaa;margin-top:8px}}
     .pagina-info b{{color:white;font-size:16px}}
     </style></head><body>
 
-    <!-- BARRA LIMPA - SÓ 3 BOTÕES -->
+    <!-- BARRA DE CIMA: PAGINA + VOLUME + PLAY TUDO JUNTO -->
     <div class='topbar'>
+      <button class='btn-pag' id='btnAntTop' onclick='mudarPagina(-1)'>◀</button>
       <button class='btn-vol' onclick='volumeMenos()'>−</button>
       <button class='btn-play' id='btnPlay' onclick='tocarOuPausar()'>▶</button>
       <button class='btn-vol' onclick='volumeMais()'>+</button>
+      <button class='btn-pag' id='btnProxTop' onclick='mudarPagina(1)'>▶</button>
     </div>
 
     <div class='titulo-area'>
       <div class='marca'>VOZ DO VENTO</div>
       <h1>O MENINO-VENTO</h1>
       <div class='sub'>KENNEDY FROTA • CAPÍTULO 1</div>
+      <div class='pagina-info'>Página <b><span id='numPagina'>1</span></b> de <b><span id='totalPaginas'>1</span></b></div>
     </div>
 
     <div class='separador'></div>
@@ -162,16 +162,7 @@ def livro():
 
     <div class='livro'>
       <div id='textoPagina'></div>
-      <div class='pagina-info'>Página <b><span id='numPagina'>1</span></b> de <b><span id='totalPaginas'>1</span></b></div>
     </div>
-
-    <!-- PASSADOR DE PÁGINA -->
-    <div class='paginador'>
-      <button id='btnAnt' onclick='mudarPagina(-1)'>◀ ANTERIOR</button>
-      <button class='prox' id='btnProx' onclick='mudarPagina(1)'>PRÓXIMA ▶</button>
-    </div>
-
-    <div class='insta' style='margin-bottom:40px'>Siga: <a href='https://instagram.com/bruna.rib' target='_blank'>@bruna.rib</a></div>
 
     <script>
     let TEXTO_COMPLETO = `{texto_js}`;
@@ -193,8 +184,8 @@ def livro():
       document.getElementById('textoPagina').innerHTML = html;
       document.getElementById('numPagina').innerText = paginaAtual + 1;
       document.getElementById('totalPaginas').innerText = paginas.length;
-      document.getElementById('btnAnt').disabled = (paginaAtual === 0);
-      document.getElementById('btnProx').disabled = (paginaAtual === paginas.length - 1);
+      document.getElementById('btnAntTop').disabled = (paginaAtual === 0);
+      document.getElementById('btnProxTop').disabled = (paginaAtual === paginas.length - 1);
       window.scrollTo({{top: 0, behavior: 'smooth'}});
     }}
 
