@@ -79,7 +79,7 @@ Cantando novamente em diferente versão:
 “Eu sou apenas um pássaro de olhos vermelhos,
 penas azuis que o tempo molhou.
 Ando apressado por mundos escuros,
-em busca da luz que nunca encontrou.”
+em busca da luz que nunca encontrei.”
 
 A música vem sem pedir licença,
 como a chuva que insiste em molhar o que já está molhado.
