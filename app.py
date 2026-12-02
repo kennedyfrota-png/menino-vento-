@@ -242,7 +242,108 @@ que um dia chamou de amigos.
 Quando isso acontecia, a tristeza lhe invadia a alma, por tamanha ingratidão que não compreendia, e ali, depois das lágrimas, fechava os olhos vermelhos. A vida tocava as notas da sua trilha sonora sem versão.
 
 A dor de sua alma é o som que movia o tempo, às vezes para frente, às vezes para trás; e quando parava de chorar a música, enxugava as lágrimas com as últimas notas.
-Abria os olhos e já estava em outro lugar."""
+Abria os olhos e já estava em outro lugar.
+
+Capítulo IV
+
+E então vinha a tristeza —
+não a leve, que passa com o vento,
+mas a pesada, a que dobra espinha,
+a que faz o menino de olhos vermelhos
+perguntar a própria alma com a mão no peito:
+Por que sempre eu? Por que nunca sou?
+
+Ele tentava não chorar.
+Dizia que era feito de estrada,
+e estrada não chora, só é seca ou molhada.
+Mas a noite é um confessionário sem padre,
+e o asfalto frio acolhe lágrimas de quem não tem colo.
+
+Então, quando a alma já não cabia de dor dentro do peito,
+ele buscava a harmônica —
+não a de tocar para os frágeis, não a de acalmar os outros.
+Buscava a harmonia espiritual secreta, que mora no vácuo, no coração, no Universo, debaixo do peito, entalada na garganta.
+a que ninguém ouve, mas o universo escuta.
+
+E tocava.
+
+As notas saíam soltas, choradas,
+como feridas que resolvem sangrar.
+Era um Ré que não era som,
+era um lamento que não pedia licença.
+E o som — ah, o som —
+Não preenchia o vazio:
+dobrava o vazio sobre si mesmo, como quem não tem um cobertor quente em noite fria.
+
+criava um buraco dentro do âmago,
+e ali, naquela fenda entre o que é, e o que podia ser,
+o tempo tropeçava.
+
+Primeiro as folhas das árvores congelavam no ar.
+Os carros nunca paravam, os motoristas não olhavam as margens da rodovia, só à frente.
+As nuvens desfaziam as imagens do dia de Sol que tinham feito,
+e a chuva caia sem vontade de ir para o céu.
+
+O menino não queria ver nada disso, mas sentia o corpo febril congelar —
+seus olhos vermelhos se fechavam,
+suas pálpebras úmidas de água e lágrimas colavam uma na outra. E sentia.
+Sentia o tempo deslizando como areia entre os dedos lentamente sem dó e não piedade do mísero ser, e era refém,
+em uma ampulheta invisível
+ora escorrendo pra frente,
+ora voltando pelo mesmo ralo.
+
+Três notas da vida para trás:
+ele se via criança de novo, mãos na grama, rosa branca.
+Seis notas da vida para frente:
+ele se via velho num futuro que nunca saberia se ia chegar.
+
+Quando a música morria —
+sempre sorria, porque toda dor tem fim, mesmo a que parece eterna —
+ele enxugava o rosto com as costas da mão, pois na palma esquerda feria a linha da vida
+guardava a harmônica no bolso do casaco roto, e a perdia. Abrindo os olhos.
+
+Nunca era o mesmo lugar
+
+Às vezes, em um albergue que nunca estivera antes.
+Às vezes, um trem balançando em trilhos em um caminho montanhoso.
+Às vezes, uma praia de areia preta ou branca,
+com o mar batendo errado, fora do compasso.
+Às vezes, em banco de praça ou um barco no mar,
+mas sempre era diferente como descer em estação trocada, sem saber onde está.
+neve caindo em pleno agosto,
+flores nascendo na água em pleno luar.
+— Era Vitória Régia!
+Sempre linda a luz da Lua.
+Como um veleiro branco solto ao vento
+Ele não se assustava mais.
+Nada o surpreendia, pois ele
+Já sabia:
+Que a música e a própria dor eram uma chave mestra de mover o tempo.
+Seria o mundo uma partitura no chão? Sem assinatura do compositor?
+Eu sou as notas da canção?
+Duvidava o pequeno coração puro.
+
+Levantava-se.
+Sacudia a poeira do tempo nos ombros.
+E começava a andar de novo.
+
+"Pelo menos", pensava,
+"não estou mais onde doeu.
+— Onde eu estava?
+Não lembrava.
+E isso já é um começo.
+Mesmo que todo começo
+seja só o ensaio de um novo fim.
+
+E os ventos do acaso, que nunca lhe deram resposta,
+sopravam suas costas, agora —
+não para empurrá-lo,
+mas para acompanhá-lo;
+como velhos inimigos que caminham sem saber para onde vão.
+Será uma missão divina de peregrinação?
+Possivelmente, não!
+Apenas “O nada nas mãos”, deitado no chão, que cura pessoas.
+O solo pode também forjar carbono em diamantes. – Lembrou-se quando era luz pura."""
 
 @app.route('/')
 def livro():
@@ -250,7 +351,7 @@ def livro():
     if os.path.exists("capa.jpg"):
         img = "<img style='width:100%;max-width:650px;display:block;margin:auto;border-radius:12px' src='/capa.jpg'>"
     t = TEXTO.replace("\\", "\\\\").replace("`", "\\`").replace("$", "\\$")
-    return f"""<html><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Voz do Vento</title><style>body{{background:#0a0a12;color:#f5f0e6;font-family:Georgia,serif;margin:0;padding-top:86px}}.livro{{max-width:650px;margin:auto;padding:20px 22px 60px}}h1{{font-size:34px;text-align:center}}p{{font-size:19px;line-height:1.8;margin-bottom:26px}}.top{{position:fixed;top:0;left:0;right:0;z-index:999;background:#111;display:flex;justify-content:center;gap:10px;padding:10px;border-bottom:1px solid #222}}.top button{{border:none;cursor:pointer;border-radius:50%;color:#fff;background:#222;width:50px;height:50px;font-size:20px}}#btnPlay{{width:64px;height:64px;font-size:28px;background:#ff4d4d !important}}</style></head><body><div class='top'><button id='bA' onclick='mp(-1)'>◀</button><button onclick='vol(-1)'>−</button><button id='btnPlay' onclick='tp()'>▶</button><button onclick='vol(1)'>+</button><button id='bP' onclick='mp(1)'>▶</button></div><div style='text-align:center;max-width:650px;margin:auto;padding:10px 20px 0'><div style='color:#aaa;letter-spacing:4px;font-size:11px'>VOZ DO VENTO</div><h1>O MENINO-VENTO</h1><div style='color:#ff4d4d;letter-spacing:3px;font-size:12px'>KENNEDY FROTA • CAPÍTULOS 1, 2 E 3</div><div style='color:#aaa;margin-top:8px'>Página <b><span id='np'>1</span></b> de <b><span id='tp2'>1</span></b></div></div><div style='height:3px;background:#ff4d4d;margin:15px auto;max-width:650px'></div>{img}<div class='livro'><div id='tx'></div></div><script>let T=`{t}`;let v=1,pa=0,toc=false,idx=0,part=[];let paras=T.split("\\n\\n").filter(x=>x.trim());let pags=[];for(let i=0;i<paras.length;i+=4)pags.push(paras.slice(i,i+4));function show(){{document.getElementById('tx').innerHTML=pags[pa].map(p=>"<p>"+p.replace(/\\n/g,"<br>")+"</p>").join("");document.getElementById('np').innerText=pa+1;document.getElementById('tp2').innerText=pags.length;document.getElementById('bA').disabled=pa==0;document.getElementById('bP').disabled=pa==pags.length-1;window.scrollTo(0,0)}}function stop(){{toc=false;speechSynthesis.cancel();document.getElementById('btnPlay').innerText='▶'}}function mp(d){{stop();pa=Math.max(0,Math.min(pags.length-1,pa+d));show()}}function vol(d){{v=Math.max(.1,Math.min(1,v+d*.2))}}function prep(){{let s=pags[pa].join("\\n\\n");let c=s.split(/(?<=[.!?\\n])\\s+/);part=[];let b="";for(let x of c){{if((b+" "+x).length>180){{if(b)part.push(b);b=x}}else b=b?b+" "+x:x}}if(b)part.push(b)}}function next(){{if(!toc)return;if(idx>=part.length){{toc=false;document.getElementById('btnPlay').innerText='▶';return}}let u=new SpeechSynthesisUtterance(part[idx]);u.lang='pt-BR';u.rate=1.05;u.pitch=.2;u.volume=v;let vs=speechSynthesis.getVoices();let vv=vs.find(x=>x.lang.includes('pt-BR'))||vs.find(x=>x.lang.includes('pt'));if(vv)u.voice=vv;u.onend=()=>{{idx++;next()}};u.onerror=()=>{{idx++;next()}};speechSynthesis.speak(u)}}function tp(){{if(speechSynthesis.speaking&&!speechSynthesis.paused){{toc=false;speechSynthesis.pause();document.getElementById('btnPlay').innerText='▶'}}else if(speechSynthesis.paused){{toc=true;speechSynthesis.resume();document.getElementById('btnPlay').innerText='⏸'}}else{{speechSynthesis.cancel();prep();idx=0;toc=true;document.getElementById('btnPlay').innerText='⏸';next()}}}}document.addEventListener('keydown',e=>{{if(e.key=='Enter'){{e.preventDefault();tp()}}if(e.key=='ArrowLeft')vol(-1);if(e.key=='ArrowRight')vol(1);if(e.key=='ArrowDown')mp(1);if(e.key=='ArrowUp')mp(-1)}});show();</script></body></html>"""
+    return f"""<html><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Voz do Vento</title><style>body{{background:#0a0a12;color:#f5f0e6;font-family:Georgia,serif;margin:0;padding-top:86px}}.livro{{max-width:650px;margin:auto;padding:20px 22px 60px}}h1{{font-size:34px;text-align:center}}p{{font-size:19px;line-height:1.8;margin-bottom:26px}}.top{{position:fixed;top:0;left:0;right:0;z-index:999;background:#111;display:flex;justify-content:center;gap:10px;padding:10px;border-bottom:1px solid #222}}.top button{{border:none;cursor:pointer;border-radius:50%;color:#fff;background:#222;width:50px;height:50px;font-size:20px}}#btnPlay{{width:64px;height:64px;font-size:28px;background:#ff4d4d !important}}</style></head><body><div class='top'><button id='bA' onclick='mp(-1)'>◀</button><button onclick='vol(-1)'>−</button><button id='btnPlay' onclick='tp()'>▶</button><button onclick='vol(1)'>+</button><button id='bP' onclick='mp(1)'>▶</button></div><div style='text-align:center;max-width:650px;margin:auto;padding:10px 20px 0'><div style='color:#aaa;letter-spacing:4px;font-size:11px'>VOZ DO VENTO</div><h1>O MENINO-VENTO</h1><div style='color:#ff4d4d;letter-spacing:3px;font-size:12px'>KENNEDY FROTA • CAPÍTULOS 1, 2, 3 E 4</div><div style='color:#aaa;margin-top:8px'>Página <b><span id='np'>1</span></b> de <b><span id='tp2'>1</span></b></div></div><div style='height:3px;background:#ff4d4d;margin:15px auto;max-width:650px'></div>{img}<div class='livro'><div id='tx'></div></div><script>let T=`{t}`;let v=1,pa=0,toc=false,idx=0,part=[];let paras=T.split("\\n\\n").filter(x=>x.trim());let pags=[];for(let i=0;i<paras.length;i+=4)pags.push(paras.slice(i,i+4));function show(){{document.getElementById('tx').innerHTML=pags[pa].map(p=>"<p>"+p.replace(/\\n/g,"<br>")+"</p>").join("");document.getElementById('np').innerText=pa+1;document.getElementById('tp2').innerText=pags.length;document.getElementById('bA').disabled=pa==0;document.getElementById('bP').disabled=pa==pags.length-1;window.scrollTo(0,0)}}function stop(){{toc=false;speechSynthesis.cancel();document.getElementById('btnPlay').innerText='▶'}}function mp(d){{stop();pa=Math.max(0,Math.min(pags.length-1,pa+d));show()}}function vol(d){{v=Math.max(.1,Math.min(1,v+d*.2))}}function prep(){{let s=pags[pa].join("\\n\\n");let c=s.split(/(?<=[.!?\\n])\\s+/);part=[];let b="";for(let x of c){{if((b+" "+x).length>180){{if(b)part.push(b);b=x}}else b=b?b+" "+x:x}}if(b)part.push(b)}}function next(){{if(!toc)return;if(idx>=part.length){{toc=false;document.getElementById('btnPlay').innerText='▶';return}}let u=new SpeechSynthesisUtterance(part[idx]);u.lang='pt-BR';u.rate=1.05;u.pitch=.2;u.volume=v;let vs=speechSynthesis.getVoices();let vv=vs.find(x=>x.lang.includes('pt-BR'))||vs.find(x=>x.lang.includes('pt'));if(vv)u.voice=vv;u.onend=()=>{{idx++;next()}};u.onerror=()=>{{idx++;next()}};speechSynthesis.speak(u)}}function tp(){{if(speechSynthesis.speaking&&!speechSynthesis.paused){{toc=false;speechSynthesis.pause();document.getElementById('btnPlay').innerText='▶'}}else if(speechSynthesis.paused){{toc=true;speechSynthesis.resume();document.getElementById('btnPlay').innerText='⏸'}}else{{speechSynthesis.cancel();prep();idx=0;toc=true;document.getElementById('btnPlay').innerText='⏸';next()}}}}document.addEventListener('keydown',e=>{{if(e.key=='Enter'){{e.preventDefault();tp()}}if(e.key=='ArrowLeft')vol(-1);if(e.key=='ArrowRight')vol(1);if(e.key=='ArrowDown')mp(1);if(e.key=='ArrowUp')mp(-1)}});show();</script></body></html>"""
 
 @app.route('/<path:n>')
 def arq(n):
