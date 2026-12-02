@@ -170,6 +170,82 @@ Sempre que pensa fazer uma amizade com uma pessoa humana.
 Elas se curam de suas feridas psicológicas e muitas vezes doenças mortais, voltaram as suas rotinas chatas e iguais, não o veem mais.
 Voltam a ser seres humanos normais.
 não saber é também existir."""
+
+*Capítulo III*
+
+E foi assim, tantas vezes,
+que o menino perdeu a conta.
+Cada encontro era um quase milagre,
+cada despedida, uma ferida surda gritando.
+
+Primeiro vinha a fragilidade:
+olhos fundos, mãos que tremem,
+almas encolhidas como papel usado.
+Ele apenas sentava ao lado.
+Às vezes tocava uma nota solta na harmônica.
+Às vezes ficava em silêncio,
+mas de um jeito que o outro ouvia o seu silêncio.
+
+O tempo passava diferente ali.
+Horas viravam minutos,
+minutos viravam eternidades de beira de calçada.
+Como um alcoólatra que não vê a hora passar.
+E então, sem que ele fizesse esforço,
+a pessoa começava a se recompor
+como um vaso rachado que resolve não quebrar de vez.
+
+— Você me salvou — diziam.
+— Foi você!
+— Eu!? — ele respondia, sem entender, e perguntava sem querer.
+
+Mas o pior vinha depois.
+A pessoa curada levantava,
+ajeitava a roupa,
+respirava o ar das rotinas mortas.
+Olhava para ele com um leve franzir de testa,
+como quem tenta lembrar de um sonho na manhã seguinte.
+
+E não o via mais.
+— Você esteve aqui o tempo todo — ele queria gritar.
+— Você me chamou de amigo.
+— Você chorou no meu ombro.
+
+Mas a pessoa já era normal outra vez.
+E os normais não enxergam andarilhos atemporais.
+
+Elas voltavam para o escritório,
+para a mesa posta,
+para o celular que nunca para de tocar.
+E o menino ficava
+com o eco de um quase abraço,
+com o gosto amargo de ter sido
+um remédio que o próprio doente esquece que tomou.
+
+"Fiz amizade de novo?", perguntava para o vento.
+O vento não respondia.
+Só soprava mais forte,
+como quem diz: "Você não aprende?
+Sua sina é ser ponte, nunca chegada.
+Ser cura, nunca curado.
+Ser visto só por quem ainda não sabe
+que amanhã vai deixar de ver o hoje."
+
+E ele então pegava a harmônica.
+Tocava um Ré maior, era a dor da solidão, mais triste que o seu dom de ser salvação.
+E seguia.
+Sempre seguia.
+Porque parar doeria ainda mais
+do que ser esquecido por aqueles
+que um dia chamou de amigos.
+
+Quando isso acontecia, a tristeza lhe invadia a alma, por tamanha ingratidão que não compreendia, e ali, depois das lágrimas, fechava os olhos vermelhos. A vida tocava as notas da sua trilha sonora sem versão.
+
+A dor de sua alma é o som que movia o tempo, às vezes para frente, às vezes para trás; e quando parava de chorar a música, enxugava as lágrimas com as últimas notas.
+Abria os olhos e já estava em outro lugar.
+
+
+
+
 @app.route('/')
 def livro():
     img=""
