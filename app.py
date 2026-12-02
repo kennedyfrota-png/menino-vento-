@@ -1,8 +1,6 @@
 import os
 from flask import Flask, send_from_directory
-
 app = Flask(__name__)
-
 TEXTO = """No chão do mundo, sem relógio ou nome,
 um menino-vento que ninguém batizou.
 Suas pegadas não guardam sombras,
@@ -172,50 +170,15 @@ Sempre que pensa fazer uma amizade com uma pessoa humana.
 Elas se curam de suas feridas psicológicas e muitas vezes doenças mortais, voltaram as suas rotinas chatas e iguais, não o veem mais.
 Voltam a ser seres humanos normais.
 não saber é também existir."""
-
 @app.route('/')
 def livro():
-    img_tag = ""
-    if os.path.exists("capa.jpg"):
-        img_tag = "<img class='capa' src='/capa.jpg'>"
-    texto_js = TEXTO.replace("\\", "\\\\").replace("`", "\\`").replace("$", "\\$")
-    return f"""
-    <html><head><meta charset='utf-8'>
-    <meta name='viewport' content='width=device-width, initial-scale=1'>
-    <title>Voz do Vento - O Menino-Vento</title>
-    <style>
-    body{{background:#0a0a12;color:#f5f0e6;font-family:Georgia,serif;margin:0;padding:0;padding-top:86px}}
-    .capa{{width:100%;max-width:650px;display:block;margin:0 auto;border-radius:12px}}
-    .livro{{max-width:650px;margin:auto;padding:20px 22px 60px}}
-    h1{{font-size:34px;text-align:center;letter-spacing:2px;margin:10px 0 2px}}
-    .sub{{text-align:center;color:#ff4d4d;letter-spacing:3px;font-size:12px;margin-bottom:2px}}
-    .marca{{text-align:center;color:#aaa;letter-spacing:4px;font-size:11px;margin-bottom:10px}}
-    p{{font-size:19px;line-height:1.8;text-align:left;margin-bottom:26px}}
-    .topbar{{position:fixed;top:0;left:0;right:0;z-index:999;background:#111;display:flex;align-items:center;justify-content:center;gap:10px;padding:10px 6px;border-bottom:1px solid #222}}
-    .topbar button{{border:none;cursor:pointer;border-radius:50%;color:white;background:#222}}
-    .btn-vol{{width:50px;height:50px;font-size:24px;font-weight:bold}}
-    .btn-play{{width:64px;height:64px;font-size:28px;background:#ff4d4d !important;box-shadow:0 0 12px #ff4d4d55}}
-    .btn-pag{{width:50px;height:50px;font-size:20px;background:#333 !important}}
-    .btn-pag:disabled{{opacity:0.3}}
-    .separador{{height:3px;background:linear-gradient(90deg,transparent,#ff4d4d,transparent);margin:15px auto 20px;max-width:650px}}
-    .titulo-area{{max-width:650px;margin:auto;padding:10px 20px 0;text-align:center}}
-    .pagina-info{{text-align:center;font-size:14px;color:#aaa;margin-top:8px}}
-    .pagina-info b{{color:white;font-size:16px}}
-    </style></head><body>
-
-    <div class='topbar'>
-      <button class='btn-pag' id='btnAntTop' onclick='mudarPagina(-1)'>◀</button>
-      <button class='btn-vol' onclick='volumeMenos()'>−</button>
-      <button class='btn-play' id='btnPlay' onclick='tocarOuPausar()'>▶</button>
-      <button class='btn-vol' onclick='volumeMais()'>+</button>
-      <button class='btn-pag' id='btnProxTop' onclick='mudarPagina(1)'>▶</button>
-    </div>
-
-    <div class='titulo-area'>
-      <div class='marca'>VOZ DO VENTO</div>
-      <h1>O MENINO-VENTO</h1>
-      <div class='sub'>KENNEDY FROTA • CAPÍTULOS 1 E 2</div>
-      <div class='pagina-info'>Página <b><span id='numPagina'>1</span></b> de <b><span id='totalPaginas'>1</span></b></div>
-    </div>
-
-    <div class='separador'></div>
+    img=""
+    if os.path.exists("capa.jpg"): img="<img style='width:100%;max-width:650px;display:block;margin:auto;border-radius:12px' src='/capa.jpg'>"
+    t=TEXTO.replace("\\","\\\\").replace("`","\\`").replace("$","\\$")
+    return f"""<html><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Voz do Vento</title><style>body{{background:#0a0a12;color:#f5f0e6;font-family:Georgia,serif;margin:0;padding-top:86px}}.livro{{max-width:650px;margin:auto;padding:20px 22px 60px}}h1{{font-size:34px;text-align:center}}p{{font-size:19px;line-height:1.8;margin-bottom:26px}}.top{{position:fixed;top:0;left:0;right:0;z-index:999;background:#111;display:flex;justify-content:center;gap:10px;padding:10px;border-bottom:1px solid #222}}.top button{{border:none;cursor:pointer;border-radius:50%;color:#fff;background:#222;width:50px;height:50px;font-size:20px}}#btnPlay{{width:64px;height:64px;font-size:28px;background:#ff4d4d !important}}</style></head><body><div class='top'><button id='bA' onclick='mp(-1)'>◀</button><button onclick='vol(-1)'>−</button><button id='btnPlay' onclick='tp()'>▶</button><button onclick='vol(1)'>+</button><button id='bP' onclick='mp(1)'>▶</button></div><div style='text-align:center;max-width:650px;margin:auto;padding:10px 20px 0'><div style='color:#aaa;letter-spacing:4px;font-size:11px'>VOZ DO VENTO</div><h1>O MENINO-VENTO</h1><div style='color:#ff4d4d;letter-spacing:3px;font-size:12px'>KENNEDY FROTA • CAPÍTULOS 1 E 2</div><div style='color:#aaa;margin-top:8px'>Página <b><span id='np'>1</span></b> de <b><span id='tp2'>1</span></b></div></div><div style='height:3px;background:#ff4d4d;margin:15px auto;max-width:650px'></div>{img}<div class='livro'><div id='tx'></div></div><script>let T=`{t}`;let v=1,pa=0,toc=false,idx=0,part=[];let paras=T.split("\\n\\n").filter(x=>x.trim());let pags=[];for(let i=0;i<paras.length;i+=4)pags.push(paras.slice(i,i+4));function show(){{document.getElementById('tx').innerHTML=pags[pa].map(p=>"<p>"+p.replace(/\\n/g,"<br>")+"</p>").join("");document.getElementById('np').innerText=pa+1;document.getElementById('tp2').innerText=pags.length;document.getElementById('bA').disabled=pa==0;document.getElementById('bP').disabled=pa==pags.length-1;window.scrollTo(0,0)}}function stop(){{toc=false;speechSynthesis.cancel();document.getElementById('btnPlay').innerText='▶'}}function mp(d){{stop();pa=Math.max(0,Math.min(pags.length-1,pa+d));show()}}function vol(d){{v=Math.max(.1,Math.min(1,v+d*.2))}}function prep(){{let s=pags[pa].join("\\n\\n");let c=s.split(/(?<=[.!?\\n])\\s+/);part=[];let b="";for(let x of c){{if((b+" "+x).length>180){{if(b)part.push(b);b=x}}else b=b?b+" "+x:x}}if(b)part.push(b)}}function next(){{if(!toc)return;if(idx>=part.length){{toc=false;document.getElementById('btnPlay').innerText='▶';return}}let u=new SpeechSynthesisUtterance(part[idx]);u.lang='pt-BR';u.rate=1.05;u.pitch=.2;u.volume=v;let vs=speechSynthesis.getVoices();let vv=vs.find(x=>x.lang.includes('pt-BR'))||vs.find(x=>x.lang.includes('pt'));if(vv)u.voice=vv;u.onend=()=>{{idx++;next()}};u.onerror=()=>{{idx++;next()}};speechSynthesis.speak(u)}}function tp(){{if(speechSynthesis.speaking&&!speechSynthesis.paused){{toc=false;speechSynthesis.pause();document.getElementById('btnPlay').innerText='▶'}}else if(speechSynthesis.paused){{toc=true;speechSynthesis.resume();document.getElementById('btnPlay').innerText='⏸'}}else{{speechSynthesis.cancel();prep();idx=0;toc=true;document.getElementById('btnPlay').innerText='⏸';next()}}}}document.addEventListener('keydown',e=>{{if(e.key=='Enter'){{e.preventDefault();tp()}}if(e.key=='ArrowLeft')vol(-1);if(e.key=='ArrowRight')vol(1);if(e.key=='ArrowDown')mp(1);if(e.key=='ArrowUp')mp(-1)}});show();</script></body></html>"""
+@app.route('/<path:n>')
+def arq(n):
+    if not n.lower().endswith(('.jpg','.jpeg','.png','.webp')): return "Nao encontrado",404
+    return send_from_directory('.',n)
+if __name__=='__main__':
+    app.run(host='0.0.0.0',port=int(os.environ.get('PORT',10000)))
