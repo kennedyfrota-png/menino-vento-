@@ -105,10 +105,138 @@ O relâmpago e trovão não vêm mais.
 A tempestade se vai.
 Só um silêncio manso.
 E ele toca até o último acorde sumir.
-Não há paz mais funda que a de quem aceita:
-não saber é também existir.
-"""
+Não há paz mais funda que a de quem aceita:Capítulo II
+ 
 
+A multidão passa por ele como um rio que ignora a pedra.
+Ninguém vê o menino de roupas velhas olhos antigos.
+ Vermelhos da tinta transparente das lágrimas. 
+Os ternos apressados, os saltos que ecoam,
+nenhum desvio de rota, nenhum olhar de soslaio. 
+
+Ele é um fantasma de carne e osso,
+um vazio que caminha entre vazios maiores.
+Mas eis o mistério que ele nunca pediu para entender:
+os frágeis o enxergam.
+
+— A senhora de cabelo ralo e passo trôpego.
+— O homem que chora sentado no degrau da farmácia.
+— O adolescente que foge de casa com 
+a rebeldia  debaixo do braço.
+
+Eles param.
+Eles o veem.
+E eles perguntam, sem saber o que perguntam.
+
+O menino então guarda a harmônica. 
+Senta no chão. 
+E de dentro do peito – onde não há memórias, mas há feridas –
+saem palavras que ele não sabe que sabe.
+
+“Senta aqui. O chão é duro, mas é verdadeiro.”
+“Não, você não está louco. O mundo é que desaprendeu a sentir.”
+“Chora. Eu não vou contar pra ninguém. Nem pra mim.”
+
+E então acontece:
+o frágil respira fundo.
+O doente endireita as costas.
+O adolescente decide, voltar para casa, não fugir.
+
+O menino não compreende.
+Não estuda psicologia, não leu nenhum manuscrito antigo.
+Só sente que, por alguns minutos,
+ele deixa de ser invisível
+para ser um espelho onde o outro se reconhece humano.
+
+Depois eles vão embora.
+Às vezes deixam um pão, uma lágrima seca na manga,
+um "Deus te abençoe" sem saber se Deus existe.
+
+E ele fica ali, sozinho de novo,
+pensando:
+— Por que eles me veem e os outros não?
+— O que há em mim que os doentes reconhecem?
+
+O vento sopra. A harmônica chama.
+E ele nunca tem resposta – só o próximo passo,
+só o próximo frágil no meio do asfalto,na viela escura, nos bares sem espelho 
+
+Talvez o mistério seja simples demais
+para que sua cabeça sem passado possa conter:
+ele é a própria fragilidade andando.
+E os doentes, por isso,
+sempre encontram o que são.
+
+Sempre que pensa fezer uma amizade com com uma  pessoa humana . 
+Elas se curam de suas feridas psicológicas e muitas vezes doenças mortais , voltaram as suas rotinas chatas e iguais, não o ver mais.
+Voltam a ser seres humanos normais
+não saber é também existir.
+
+Capítulo II
+ 
+
+A multidão passa por ele como um rio que ignora a pedra.
+Ninguém vê o menino de roupas velhas olhos antigos.
+ Vermelhos da tinta transparente das lágrimas. 
+Os ternos apressados, os saltos que ecoam,
+nenhum desvio de rota, nenhum olhar de soslaio. 
+
+Ele é um fantasma de carne e osso,
+um vazio que caminha entre vazios maiores.
+Mas eis o mistério que ele nunca pediu para entender:
+os frágeis o enxergam.
+
+— A senhora de cabelo ralo e passo trôpego.
+— O homem que chora sentado no degrau da farmácia.
+— O adolescente que foge de casa com 
+a rebeldia  debaixo do braço.
+
+Eles param.
+Eles o veem.
+E eles perguntam, sem saber o que perguntam.
+
+O menino então guarda a harmônica. 
+Senta no chão. 
+E de dentro do peito – onde não há memórias, mas há feridas –
+saem palavras que ele não sabe que sabe.
+
+“Senta aqui. O chão é duro, mas é verdadeiro.”
+“Não, você não está louco. O mundo é que desaprendeu a sentir.”
+“Chora. Eu não vou contar pra ninguém. Nem pra mim.”
+
+E então acontece:
+o frágil respira fundo.
+O doente endireita as costas.
+O adolescente decide, voltar para casa, não fugir.
+
+O menino não compreende.
+Não estuda psicologia, não leu nenhum manuscrito antigo.
+Só sente que, por alguns minutos,
+ele deixa de ser invisível
+para ser um espelho onde o outro se reconhece humano.
+
+Depois eles vão embora.
+Às vezes deixam um pão, uma lágrima seca na manga,
+um "Deus te abençoe" sem saber se Deus existe.
+
+E ele fica ali, sozinho de novo,
+pensando:
+— Por que eles me veem e os outros não?
+— O que há em mim que os doentes reconhecem?
+
+O vento sopra. A harmônica chama.
+E ele nunca tem resposta – só o próximo passo,
+só o próximo frágil no meio do asfalto,na viela escura, nos bares sem espelho 
+
+Talvez o mistério seja simples demais
+para que sua cabeça sem passado possa conter:
+ele é a própria fragilidade andando.
+E os doentes, por isso,
+sempre encontram o que são.
+
+Sempre que pensa fezer uma amizade com com uma  pessoa humana . 
+Elas se curam de suas feridas psicológicas e muitas vezes doenças mortais , voltaram as suas rotinas chatas e iguais, não o ver mais.
+Voltam a ser seres humanos normais
 @app.route('/')
 def livro():
     img_tag = ""
