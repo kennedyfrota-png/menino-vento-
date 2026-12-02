@@ -1,11 +1,11 @@
-6import os
+import os
 from flask import Flask, send_from_directory
 
 app = Flask(__name__)
 
 TEXTO = """No chão do mundo, sem relógio ou nome,
 um menino-vento que ninguém batizou.
-Suas pegadas não guardam  sombras,
+Suas pegadas não guardam sombras,
 seu passado é um campo que nunca florou.
 
 Acordou vivo num dia sem data,
@@ -105,81 +105,15 @@ O relâmpago e trovão não vêm mais.
 A tempestade se vai.
 Só um silêncio manso.
 E ele toca até o último acorde sumir.
-Não há paz mais funda que a de quem aceita:Capítulo II
- 
-
-A multidão passa por ele como um rio que ignora a pedra.
-Ninguém vê o menino de roupas velhas olhos antigos.
- Vermelhos da tinta transparente das lágrimas. 
-Os ternos apressados, os saltos que ecoam,
-nenhum desvio de rota, nenhum olhar de soslaio. 
-
-Ele é um fantasma de carne e osso,
-um vazio que caminha entre vazios maiores.
-Mas eis o mistério que ele nunca pediu para entender:
-os frágeis o enxergam.
-
-— A senhora de cabelo ralo e passo trôpego.
-— O homem que chora sentado no degrau da farmácia.
-— O adolescente que foge de casa com 
-a rebeldia  debaixo do braço.
-
-Eles param.
-Eles o veem.
-E eles perguntam, sem saber o que perguntam.
-
-O menino então guarda a harmônica. 
-Senta no chão. 
-E de dentro do peito – onde não há memórias, mas há feridas –
-saem palavras que ele não sabe que sabe.
-
-“Senta aqui. O chão é duro, mas é verdadeiro.”
-“Não, você não está louco. O mundo é que desaprendeu a sentir.”
-“Chora. Eu não vou contar pra ninguém. Nem pra mim.”
-
-E então acontece:
-o frágil respira fundo.
-O doente endireita as costas.
-O adolescente decide, voltar para casa, não fugir.
-
-O menino não compreende.
-Não estuda psicologia, não leu nenhum manuscrito antigo.
-Só sente que, por alguns minutos,
-ele deixa de ser invisível
-para ser um espelho onde o outro se reconhece humano.
-
-Depois eles vão embora.
-Às vezes deixam um pão, uma lágrima seca na manga,
-um "Deus te abençoe" sem saber se Deus existe.
-
-E ele fica ali, sozinho de novo,
-pensando:
-— Por que eles me veem e os outros não?
-— O que há em mim que os doentes reconhecem?
-
-O vento sopra. A harmônica chama.
-E ele nunca tem resposta – só o próximo passo,
-só o próximo frágil no meio do asfalto,na viela escura, nos bares sem espelho 
-
-Talvez o mistério seja simples demais
-para que sua cabeça sem passado possa conter:
-ele é a própria fragilidade andando.
-E os doentes, por isso,
-sempre encontram o que são.
-
-Sempre que pensa fezer uma amizade com com uma  pessoa humana . 
-Elas se curam de suas feridas psicológicas e muitas vezes doenças mortais , voltaram as suas rotinas chatas e iguais, não o ver mais.
-Voltam a ser seres humanos normais
-não saber é também existir.
+Não há paz mais funda que a de quem aceita:
 
 Capítulo II
- 
 
 A multidão passa por ele como um rio que ignora a pedra.
 Ninguém vê o menino de roupas velhas olhos antigos.
- Vermelhos da tinta transparente das lágrimas. 
+Vermelhos da tinta transparente das lágrimas.
 Os ternos apressados, os saltos que ecoam,
-nenhum desvio de rota, nenhum olhar de soslaio. 
+nenhum desvio de rota, nenhum olhar de soslaio.
 
 Ele é um fantasma de carne e osso,
 um vazio que caminha entre vazios maiores.
@@ -188,15 +122,15 @@ os frágeis o enxergam.
 
 — A senhora de cabelo ralo e passo trôpego.
 — O homem que chora sentado no degrau da farmácia.
-— O adolescente que foge de casa com 
-a rebeldia  debaixo do braço.
+— O adolescente que foge de casa com
+a rebeldia debaixo do braço.
 
 Eles param.
 Eles o veem.
 E eles perguntam, sem saber o que perguntam.
 
-O menino então guarda a harmônica. 
-Senta no chão. 
+O menino então guarda a harmônica.
+Senta no chão.
 E de dentro do peito – onde não há memórias, mas há feridas –
 saem palavras que ele não sabe que sabe.
 
@@ -226,7 +160,7 @@ pensando:
 
 O vento sopra. A harmônica chama.
 E ele nunca tem resposta – só o próximo passo,
-só o próximo frágil no meio do asfalto,na viela escura, nos bares sem espelho 
+só o próximo frágil no meio do asfalto, na viela escura, nos bares sem espelho
 
 Talvez o mistério seja simples demais
 para que sua cabeça sem passado possa conter:
@@ -234,9 +168,11 @@ ele é a própria fragilidade andando.
 E os doentes, por isso,
 sempre encontram o que são.
 
-Sempre que pensa fezer uma amizade com com uma  pessoa humana . 
-Elas se curam de suas feridas psicológicas e muitas vezes doenças mortais , voltaram as suas rotinas chatas e iguais, não o ver mais.
-Voltam a ser seres humanos normais
+Sempre que pensa fazer uma amizade com uma pessoa humana.
+Elas se curam de suas feridas psicológicas e muitas vezes doenças mortais, voltaram as suas rotinas chatas e iguais, não o veem mais.
+Voltam a ser seres humanos normais.
+não saber é também existir."""
+
 @app.route('/')
 def livro():
     img_tag = ""
@@ -255,7 +191,6 @@ def livro():
     .sub{{text-align:center;color:#ff4d4d;letter-spacing:3px;font-size:12px;margin-bottom:2px}}
     .marca{{text-align:center;color:#aaa;letter-spacing:4px;font-size:11px;margin-bottom:10px}}
     p{{font-size:19px;line-height:1.8;text-align:left;margin-bottom:26px}}
-    /* BARRA DE CIMA - TUDO JUNTO */
     .topbar{{position:fixed;top:0;left:0;right:0;z-index:999;background:#111;display:flex;align-items:center;justify-content:center;gap:10px;padding:10px 6px;border-bottom:1px solid #222}}
     .topbar button{{border:none;cursor:pointer;border-radius:50%;color:white;background:#222}}
     .btn-vol{{width:50px;height:50px;font-size:24px;font-weight:bold}}
@@ -268,7 +203,6 @@ def livro():
     .pagina-info b{{color:white;font-size:16px}}
     </style></head><body>
 
-    <!-- BARRA DE CIMA: PAGINA + VOLUME + PLAY TUDO JUNTO -->
     <div class='topbar'>
       <button class='btn-pag' id='btnAntTop' onclick='mudarPagina(-1)'>◀</button>
       <button class='btn-vol' onclick='volumeMenos()'>−</button>
@@ -280,131 +214,8 @@ def livro():
     <div class='titulo-area'>
       <div class='marca'>VOZ DO VENTO</div>
       <h1>O MENINO-VENTO</h1>
-      <div class='sub'>KENNEDY FROTA • CAPÍTULO 1</div>
+      <div class='sub'>KENNEDY FROTA • CAPÍTULOS 1 E 2</div>
       <div class='pagina-info'>Página <b><span id='numPagina'>1</span></b> de <b><span id='totalPaginas'>1</span></b></div>
     </div>
 
     <div class='separador'></div>
-
-    {img_tag}
-
-    <div class='livro'>
-      <div id='textoPagina'></div>
-    </div>
-
-    <script>
-    let TEXTO_COMPLETO = `{texto_js}`;
-    let volumeAtual = 1.0;
-    let partes = [];
-    let indiceAtual = 0;
-    let tocando = false;
-
-    let paragrafos = TEXTO_COMPLETO.split("\\n\\n").filter(p => p.trim() !== "");
-    let paginas = [];
-    let POR_PAGINA = 4;
-    for (let i=0; i<paragrafos.length; i+=POR_PAGINA) {{
-      paginas.push(paragrafos.slice(i, i+POR_PAGINA));
-    }}
-    let paginaAtual = 0;
-
-    function mostrarPagina() {{
-      let html = paginas[paginaAtual].map(p => "<p>" + p.replace(/\\n/g, "<br>") + "</p>").join("");
-      document.getElementById('textoPagina').innerHTML = html;
-      document.getElementById('numPagina').innerText = paginaAtual + 1;
-      document.getElementById('totalPaginas').innerText = paginas.length;
-      document.getElementById('btnAntTop').disabled = (paginaAtual === 0);
-      document.getElementById('btnProxTop').disabled = (paginaAtual === paginas.length - 1);
-      window.scrollTo({{top: 0, behavior: 'smooth'}});
-    }}
-
-    function pararLeitura() {{
-      tocando = false;
-      window.speechSynthesis.cancel();
-      document.getElementById('btnPlay').innerText = '▶';
-    }}
-
-    function mudarPagina(dir) {{
-      pararLeitura();
-      paginaAtual = Math.max(0, Math.min(paginas.length-1, paginaAtual + dir));
-      mostrarPagina();
-    }}
-
-    function volumeMenos() {{ volumeAtual = Math.max(0.1, volumeAtual - 0.2); }}
-    function volumeMais() {{ volumeAtual = Math.min(1, volumeAtual + 0.2); }}
-
-    function prepararPartesDaPagina() {{
-      let texto = paginas[paginaAtual].join("\\n\\n");
-      let cru = texto.split(/(?<=[.!?\\n])\\s+/);
-      partes = [];
-      let bloco = "";
-      for (let p of cru) {{
-        if ((bloco + " " + p).length > 180) {{
-          if (bloco.trim()) partes.push(bloco.trim());
-          bloco = p;
-        }} else {{
-          bloco = bloco ? bloco + " " + p : p;
-        }}
-      }}
-      if (bloco.trim()) partes.push(bloco.trim());
-    }}
-
-    function falarProxima() {{
-      if (!tocando) return;
-      if (indiceAtual >= partes.length) {{
-        tocando = false;
-        document.getElementById('btnPlay').innerText = '▶';
-        return;
-      }}
-      let u = new SpeechSynthesisUtterance(partes[indiceAtual]);
-      u.lang = 'pt-BR'; u.rate = 1.05; u.pitch = 0.2; u.volume = volumeAtual;
-      let vozes = window.speechSynthesis.getVoices();
-      let v = vozes.find(x => x.lang.includes('pt-BR')) || vozes.find(x => x.lang.includes('pt'));
-      if (v) u.voice = v;
-      u.onend = () => {{ indiceAtual++; falarProxima(); }};
-      u.onerror = () => {{ indiceAtual++; falarProxima(); }};
-      window.speechSynthesis.speak(u);
-    }}
-
-    function tocarOuPausar() {{
-      if (window.speechSynthesis.speaking && !window.speechSynthesis.paused) {{
-        tocando = false;
-        window.speechSynthesis.pause();
-        document.getElementById('btnPlay').innerText = '▶';
-      }} else if (window.speechSynthesis.paused) {{
-        tocando = true;
-        window.speechSynthesis.resume();
-        document.getElementById('btnPlay').innerText = '⏸';
-      }} else {{
-        window.speechSynthesis.cancel();
-        prepararPartesDaPagina();
-        indiceAtual = 0;
-        tocando = true;
-        document.getElementById('btnPlay').innerText = '⏸';
-        falarProxima();
-      }}
-    }}
-
-    document.addEventListener('keydown', function(e) {{
-      if (e.key === 'Enter') {{ e.preventDefault(); tocarOuPausar(); }}
-      if (e.key === 'ArrowLeft') {{ e.preventDefault(); volumeMenos(); }}
-      if (e.key === 'ArrowRight') {{ e.preventDefault(); volumeMais(); }}
-      if (e.key === 'ArrowDown' || e.key === 'PageDown') {{ e.preventDefault(); mudarPagina(1); }}
-      if (e.key === 'ArrowUp' || e.key === 'PageUp') {{ e.preventDefault(); mudarPagina(-1); }}
-    }});
-
-    mostrarPagina();
-    </script>
-    </body></html>
-    """
-
-@app.route('/<path:nome>')
-def arquivo(nome):
-    if not nome.lower().endswith(('.jpg', '.jpeg', '.png', '.webp')):
-        return "Não encontrado", 404
-    if ".." in nome or nome.startswith("/"):
-        return "Não encontrado", 404
-    return send_from_directory('.', nome)
-
-if __name__ == '__main__':
-    port = int(os.environ.get('PORT', 10000))
-    app.run(host='0.0.0.0', port=port)
