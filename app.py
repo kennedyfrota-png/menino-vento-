@@ -545,8 +545,482 @@ para a próxima vez que ele precisasse
 lembrar, na posição fetal,
 que mesmo sem rosto,
 o amor existe.""",
-"Capítulo VII": """COLA AQUI O TEXTO COMPLETO DO CAPÍTULO VII - UM DIA DIFERENTE""",
-"Capítulo VIII": """COLA AQUI O TEXTO COMPLETO DO CAPÍTULO VIII - NOS BRAÇOS DA MÃE / HOTEL""",
+"Capítulo VII": """Um dia diferente
+
+"Andando pelo centro dessa nova cidade com muitas pessoas passando por ele. Não foi visto e pensou: O mundo se curou?
+Agora a todas as pessoas estão felizes? Eu estou condenado a solidão!
+Dias passaram-se e ninguém se aproximou.
+Tocou, cantou, gritou e até abordou pessoas.
+Não!
+Não teve êxito, ninguém falou com ele.
+Só desdenho, olhares de desprezo e silêncio, nem mesmo uma repreensão.
+—Agora fui condenado a um mal maior que a dor da carne; a solidão.
+— Entre a dor e o nada eu prefiro a dor.
+
+Então saiu correndo para fugir dele mesmo.
+Ele e caiu cortando a mão esquerda
+um carrinho de lata que uma criança brincava com o pai e ambos estavam felizes.
+E sentiu a sua própria dor e foi para o céu pela primeira vez "
+
+Foi num dia diferente.
+O sol estava lá, como sempre,
+mas a luz parecia não o alcançar.
+Ele andou pelo centro da cidade —
+aquele formigueiro de gente apressada,
+rostos que se cruzam sem se ver,
+ombros que se esbarram sem se tocar.
+
+Mas ele, dessa vez, não era só ignorado.
+Era invisível.
+
+As pessoas passavam por ele
+como se ele fosse feito de vidro ou um fantasma.
+Não desviavam, não tropeçavam,
+não sentiam seu cheiro, não ouviam seus passos.
+Ele era um buraco no mundo,
+um vazio que andava.
+
+"O mundo se curou", pensou,
+com um frio na espinha que não era febre.
+"Todos estão felizes agora.
+Todos têm amigos, casa, uma mesa posta.
+E eu... eu fiquei para trás.
+Sobrou só eu.
+Sobrou só o que cura,
+mas nunca é curado."
+
+A solidão baixou sobre ele
+como um céu que desaba sem fazer barulho.
+Pior que a dor da carne.
+Pior que o câncer dos outros.
+Pior que a insônia, pior que a úlcera,
+pior que tudo o que já ardeu em seus ossos.
+
+"Entre a dor e o nada",
+ele sussurrou para ninguém,
+"eu prefiro a dor."
+
+Passaram-se dias ou foram séculos?
+Ele já não sabia mais medir o tempo
+quando o tempo não vinha tocar no seu ombro.
+
+Ele tentou tudo o que nunca tinha tentado.
+Abordou uma mulher que amarrava o sapato:
+— Por favor, me veja, fale comigo.
+Ela levantou, ajeitou a bolsa, e foi embora
+como se ele fosse uma mosca morta no chão.
+
+Tentou tocar sua harmônica no meio da praça.
+Ninguém olhou.
+Ninguém parou.
+Ninguém jogou uma moeda,
+nem pediu que calasse a boca.
+
+Gritou.
+Gritou o nome que não tinha:
+— Eu existo!
+As pessoas apenas desviavam
+como se o som não existisse.
+Para a sociedade era apenas mais um de rua.
+O silêncio dos outros
+era mais ensurdecedor que o trovão
+
+que o impediu de colher a rosa branca em sua infância.
+
+Foi então que ele correu.
+Correu para fugir daquela invisibilidade nova,
+daquele castigo sem grades,
+daquela prisão a céu aberto.
+
+Correu sem olhar para o chão,
+sem ver o carrinho de lata,
+sem ver a criança que brincava com o pai,
+ambos sorrindo felizes —
+um sorriso bobo, comum, humano,
+daqueles que ele nunca teve.
+
+Ele caiu sobre o carrinho de lata do menino.
+E a lata enferrujada
+cortou sua mão esquerda —
+a mesma que segurava a harmônica,
+a mesma que ele estendia para os frágeis,
+a mesma que nunca pediu nada em troca.
+
+O sangue escorreu quente.
+Vermelho como seus olhos que chora.
+Vermelho como néctar da rosa branca que ele nunca pode ferir.
+
+E ele sentiu.
+Não a dor dos outros.
+Não a dor emprestada.
+Não a dor que vem depois da cura.
+
+Ele sentiu sua própria dor.
+Pela primeira vez.
+Uma dor pequena, ridícula,
+um corte de nada em termos de sofrimento.
+Mas sua. A primeira!
+Inteiramente sua.
+
+o menino que nunca conheceu a mãe,
+que nunca soube de onde veio,
+que curou tanta gente sem nunca ser curado,
+sentou no chão sujo da cidade indiferente,
+olhou para o sangue na palma da mão,
+e chorou de alegria e por ser dele.
+
+Não a lágrima que evapora ao vento.
+Não como o pranto seco dos andarilhos.
+Chorou com soluço, com nariz escorrendo,
+com ombros caídos,
+com a boca aberta, sem berro
+que finalmente alguém viu o sangue que o ia libertar.
+
+Uma senhora de bengala parou.
+Olhou para ele.
+Viu ele.
+— Meu filho, o que houve?
+Ele não respondeu.
+Só mostrou a mão ensanguentada,
+como quem mostra um troféu.
+"Doeu", ele quis dizer.
+"Do eu. Pela primeira vez.
+Eu existo, uma pessoa que sente dor.
+
+A senhora abaixou com dificuldade,
+tirou um lenço do bolso,
+e enrolou no ferimento.
+Não perguntou seu nome.
+Não perguntou de onde vinha.
+Só fez o curativo improvisado;
+e disse:
+— Vai doer mais um pouco.
+—Depois passa!
+
+Ele olhou para ela
+com olhos vermelhos de choro de nascença,
+e pela primeira vez
+entendeu o que era ser um humano
+de verdade:
+não curar,
+não salvar,
+não ser ponte.
+
+Ser só alguém
+que sangra
+e é visto.
+
+E no fundo do bolso roto,
+a harmônica esperou.
+Mas ele não tocou.
+Não agora.
+Agora ele só queria
+sentir o lenço da senhora
+e o sangue que era dele,
+só dele,
+pela primeira vez.""",
+"Capítulo VIII": """Ficou olhando para o lenço branco.
+O seu sangue e desmaiou.
+Voltou no tempo
+Sem precisar tocar a harmônica
+Direto para os braços de sua mãe
+Foi como nunca tivesse vivido nada até aquele momento.
+Ele foi para o Céu pela primeira vez
+Estava nos braços do anjo mais lindo do mundo terrestre
+Olhava fixamente nos seus olhos
+
+O sangue no lenço branco
+era uma mancha que parava de crescer.
+Ele olhou para aquela flor vermelha
+—A rosa que nunca pôde colher —
+e o tempo, que sempre exigiu a música para se mover,
+agora se dobrava sem ter.
+Sem esforço.
+Sem perdão.
+
+O chão sumiu.
+O corte na mão esquerda doía,
+mas a dor era doce,
+porque era sua,
+e porque era o fio
+puxando-o para trás.
+
+Ele voltou.
+Não como viajante,
+não como espectador,
+não como o menino que sempre observa o mundo de fora.
+Voltou como quem entra e nasce.
+
+E pela primeira vez —
+a primeira vez em toda a sua existência sem data,
+sem certidão, sem primeira lembrança —
+ele não estava sozinho.
+
+Estava nos braços de alguém.
+Braços quentes.
+Braços que sabiam exatamente o contorno de suas costas pequeninas.
+Braços que o envolviam inteiro
+como se ele coubesse ali
+e em nenhum outro lugar do mundo.
+
+Ele era um bebê.
+Ou era só a alma dele,
+despojada de todas as dores que carregou,
+de todas as curas que distribuiu,
+de todas as invisibilidades que sofreu.
+E a mulher que o segurava
+não parava de olhar nos seus olhos.
+
+Mãe.
+
+Ele não precisava lembrar o rosto.
+Ela estava ali.
+Rosto de lua cheia.
+Olhos da cor do mel escuro.
+Cabelos caindo sobre os ombros
+como cascata de noite tranquila.
+
+Ela não falava.
+Mas seus olhos diziam tudo:
+"Eu sei. Eu sei que você não lembrava.
+Eu sei que você procurou.
+Eu sei que doeu.
+Mas agora acabou."
+
+O menino — o andarilho, o curador, o invisível,
+o que tocou harmônica nas madrugadas do mundo —
+
+sentiu o que nunca tinha sentido antes:
+pertencimento.
+
+Não aquela pertença provisória dos frágeis que curava e partiam.
+Não a pertença do papelão na rua.
+Não a pertença do saco na carroceria.
+
+Pertencimento de verdade.
+De carne e alma coladas.
+De respiração no mesmo ritmo.
+De olhos que se encontram
+e não precisam perguntar "quem é você?"
+porque já sabem:
+"Você é meu.
+Você sempre foi meu.
+Só demorou para chegar."
+
+Ele foi para o Céu.
+Não aquele céu das religiões,
+com tronos e harpas e portões de pérolas.
+
+Foi para o céu que é um colo.
+O céu que é um cheiro.
+O céu que é uma mulher que não solta você
+nem para pegar ar.
+
+Ela era o anjo mais lindo do mundo.
+Não tinha asas, não tinha auréola.
+Tinha mãos calejadas de lavar roupa.
+Tinha olheiras de noites em claro.
+Tinha um sorriso brilhante,
+ que iluminava o ambiente inteiro onde estavam
+quando olhava para ele.
+
+"Você existiu", diziam os olhos dela.
+"Você existiu antes de qualquer lembrança.
+Você existiu em mim.
+E eu nunca te esqueci.
+Mesmo que você não se lembrasse."
+
+Ele não falou nada.
+Bebês não falam.
+Andarilhos atemporais também não,
+quando encontram o que nunca souberam que procuravam.
+
+Apenas fechou os olhos azuis —
+e pela primeira vez, não eram vermelhos de choro,
+mas de nascença como todo beber, vindos de um céu misterioso.
+Eram no coração vermelhos de amor recebido.
+
+Apertou a mãozinha minúscula
+no peito dela.
+E sentiu o coração dela bater
+como se fosse o seu.
+Ele Pensou:
+—Estou em casa?
+—Sim! estou em casa.
+
+E o tempo, que sempre fugia ou tropeçava,
+parou.
+Não para frente, não para trás.
+Parou naquele abraço.
+E nunca mais precisaria passar.
+-Não quero que passe tempo, deixe me aqui com minha mãe.
+O tempo não atende pedidos, ele apenas vai levando tudo e a todos.
+—Eu sei,— pois, —viajei contigo!
+Sua mãe lhe colocou no berço e o beijou
+Adormeceu sorrindo.
+O berço era de madeira simples,
+mas balançava no ritmo exato do coração dela.
+Ele sorriu —
+um sorriso de bebê que não sabe o que é dor,
+que não conhece harmônica, nem papelão, nem solidão.
+A mãe cantarolou algo sem palavras,
+beijou sua testa,
+e apagou a luz.
+
+Ele dormiu.
+
+E acordou no dia seguinte adulto em uma cama de um luxuoso hotel e pensou: será isso tudo que vivi foi apenas um sonho?
+Quem sou eu?
+
+O teto não era de céu estrelado.
+Era de gesso ornamentado, com lustre de cristal.
+Os lençóis cheiravam a lavanda cara.
+O travesseiro era macio como nuvens da ilusão.
+
+Ele abriu os olhos —
+e já não eram vermelhos.
+Sentou-se na cama king size.
+Olhou para as mãos:
+grandes, firmes, com uma cicatriz na mão esquerda, não era recente.
+Olhou para o corpo:
+adulto. Forte. Inteiro.
+
+O quarto era uma suíte de hotel.
+Vidros do chão ao teto mostravam uma cidade que ele não reconhecia.
+Arranha-céus. Pontes. Um rio cortando tudo ao meio.
+Nenhuma poeira de estrada.
+Nenhum papelão no chão.
+Nenhum cheiro de chuva e diesel.
+
+"Será que tudo o que vivi foi apenas um sonho?"
+
+A pergunta ecoou no silêncio engomado do quarto.
+Ele levantou.
+Descalço no tapete felpudo.
+Foi até o espelho.
+
+Um homem adulto, olhava de volta.
+Cabelos escuros, um pouco compridos.
+Olhos castanhos —, não vermelhos.
+Barba por fazer.
+Poucas cicatrizes do tempo.
+Mas alguma coisa nos olhos...
+uma profundidade que combinava com a roupa de grife que alguém deixou ali na mala aberta.
+
+"Quem sou eu?"
+
+A pergunta seguinte doeu mais que a primeira.
+Porque na primeira ele ainda tinha a dúvida.
+Na segunda, ele percebeu:
+não sabia.
+Não sabia o nome.
+Não sabia a idade.
+Não sabia se tinha família, se devia contas,
+se amava alguém, se alguém o amava.
+
+Tocou o peito.
+O coração batia — normal, humano, sem pressa.
+Não tinha harmônica no bolso.
+Não tinha dor dos outros latejando nos ossos.
+Não tinha a certeza de que era ponte.
+
+"Foi um sonho!"
+
+Ele andou pelo quarto.
+Na mesa, uma bandeja com café e um bilhete.
+O bilhete dizia, em letras elegantes:
+"Bom dia! O checkout é ao meio-dia.
+Agradecemos a preferência."
+
+Nada mais.
+Nenhum nome.
+Nenhum "para fulano".
+Nenhum indício de quem o colocou ali.
+
+Ele abriu a janela.
+O vento da cidade entrou —
+frio, anônimo, apressado.
+Não era o vento do acaso.
+Era só vento mesmo.
+Sentou na cama.
+Enterrou o rosto nas mãos que tinham a cicatriz.
+E tentou, com todas as forças,
+lembrar de algo antes do berço.
+E tudo foi tão nítido como o raiar do dia.
+Lembrava da mãe. Do colo, do cheiro.
+Lembrava do sorriso dela antes de apagar a luz.
+Mas depois?
+Um salto.
+Um buraco.
+E agora este quarto, este corpo, este silêncio de luxo.
+
+"E se o sonho era a outra vida?
+E se eu nunca fui andarilho?
+E se nunca curei ninguém?
+E se a rosa branca, o trovão, a harmônica, o papelão, a noite no saco na carroceria.
+nunca existiram?"
+
+A possibilidade era mais dolorosa
+do que qualquer dúvida que ele já carregou.
+Porque se foi tudo só um sonho,
+então ele nunca foi ponte entre o divino e a carne.
+Nunca salvou ninguém.
+Nunca sofreu por amor aos outros.
+Nunca foi invisível.
+
+Foi apenas um homem
+que dormiu num hotel caro
+e teve um pesadelo longo demais.
+
+"Ou... ou o sonho é agora."
+
+Ele olhou para as mãos novamente.
+Fechou os olhos.
+Tentou sentir o som .
+Tentou sentir o vento.
+Tentou sentir a falta da mãe.
+
+Nada era muito real
+
+Abriu os olhos.
+A cidade lá fora brilhava, indiferente.
+O café esfriava.
+O checkout se aproximava.
+
+Ele levantou.
+Vestiu a roupa de luxo que não sabia se era sua.
+Calçou sapatos que nunca sentiram o chão de estrada.
+E antes de abrir a porta para o corredor silencioso,
+parou.
+
+Sussurrou para o espelho:
+
+— Se eu sou alguém, que esse alguém seja bom.
+Se eu fui andarilho, que as curas que fiz tenham sido reais.
+Se eu fui apenas um sonhador,
+que eu sonhe de novo esta noite
+com a mãe que me embalou.
+
+Abriu a porta.
+O corredor estava vazio.
+O elevador desceu em silêncio.
+O saguão do hotel brilhava em mármore e flores frescas.
+Não conhecia ninguém.
+Ninguém o ignorou.
+Ninguém o viu com olhos de frágil ou de indiferente.
+Ele era apenas um homem
+sem nome, sem passado,
+saindo de um hotel
+para uma cidade que não sabia
+se era real ou ilusão.
+No bolso da calça de seda,
+sem saber como,
+uma pétala branca,
+murcha.
+O quase nada também e tudo que você tem.
+Era um bom sinal do real.
+Ele sorriu.
+E seguiu.""",
 "Capítulo IX": """COLA AQUI O TEXTO COMPLETO DO CAPÍTULO IX - SR. EDWARD ATORF / ITÁLIA""",
 "Capítulo X": """COLA AQUI O TEXTO COMPLETO DO CAPÍTULO X - BERLIM / LONGEVIDADE""",
 }
