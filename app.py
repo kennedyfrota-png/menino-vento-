@@ -1147,7 +1147,398 @@ Não a de verdade.
 Mas as notas da memória de uma vida.
 E isso, talvez, fosse o suficiente para um recomeço
 para ele não se perder outra vez.""",
-"Capítulo X": """COLA AQUI O TEXTO COMPLETO DO CAPÍTULO X - BERLIM / LONGEVIDADE""",
+"Capítulo X": """No carro próximo ao hotel avistou um outdoor luminoso convidando os acadêmicos de medicina e interessados para um evento com Dr. Edward C. Atorf.
+Tendo como tema: Longevidade humana usando a energia do som na medicina quântica.
+Ele estacionou o carro embaixo da publicidade para ver de perto a sua foto gigante.
+
+O sol da Toscana já pintava o céu de laranja e ocre,
+e havia um silêncio antigo entre as fileiras de flores que parecia saber de coisas que ele ainda não sabia.
+
+Antes de desligar o motor,
+notou algo sob o banco do carona.
+Uma curiosidade que não era sua — ou era?
+A mão deslizou pelo couro frio e encontrou.
+
+Uma pasta de couro do laptop.
+Dentro, um livro com muitas páginas,
+Com letras douradas na capa azul,
+Com o título;
+"Ressonâncias do Ser:
+Aplicações da Frequência Sonora na Medicina Quântica
+e seus Efeitos na Longevidade Celular"
+Edward C. Atorf, PhD.
+
+Ele abriu.
+A página de rosto trazia uma foto sua —
+do homem no espelho, o mesmo,
+de terno escuro e olhar que parecia enxergar através do mundo.
+Abaixo, uma biografia:
+"Edward C. Atorf é referência internacional em medicina vibracional.
+Formado por Harvard e pela Universidade de Bolonha.
+Pesquisador visitante no CERN.
+Seu trabalho sobre a influência das frequências sonoras na regeneração tecidual revolucionou a compreensão da longevidade humana."
+
+Ele prendeu a respiração.
+
+"Criador do Método da harmônica em Ré — técnica que utiliza notas específicas para alinhamento de campos energéticos e reversão de processos degenerativos."
+
+As mãos tremeram.
+A harmonia da harmônica.
+O Ré.
+Não era sonho.
+Ou era, mas um sonho que ele mesmo tinha escrito antes mesmo de sonhar.
+
+Dentro do livro, um folheto caiu no colo dele.
+Papel couchê, brilhante, fotos de um salão com candelabros de cristal.
+Letras douradas:
+
+"Convidado Especial"
+Edward C. Atorf
+Palestra Magna: "A Música do Infinito — Frequência, Consciência e Imortalidade"
+Hotel de Russie — Roma
+Sala dos Espelhos
+Daqui a dois dias.
+
+No canto do folheto, um selo vermelho:
+"Evento Exclusivo — Últimas vagas. Ingressos: 5.000 euros."
+
+Ele fechou os olhos.
+O vento entrava pela janela aberta
+e balançava os girassóis como um regente rege uma orquestra.
+
+Não sou andarilho.
+Sou doutor.
+Não curo com o olhar.
+Curo com a ciência.
+Não durmo no papelão.
+Durmo no Hotel de Russie.
+Mas então, por que doía?
+Por que o peito apertava
+como se estivesse perdendo algo que nunca teve?
+
+Ele leu o folheto de novo.
+"Edward C. Atorf revolucionará o conceito de envelhecimento."
+"Sessão de autógrafos após a palestra."
+"Vinho e canapés."
+
+Olhou para as mãos.
+Mãos de doutor.
+Com uma cicatriz na mão esquerda.
+Com sons de harmônica na mente.
+Com o corte do carrinho de lata, quando brincava com seu pai!
+
+Mas também sem a pétala.
+A pétala branca que ele guardara no bolso — cadê?
+Buscou.
+Achou o conhecimento.
+A flor da sabedoria.
+"Ela ficou no sonho", pensou.
+"Ou o sonho ficou nela."
+
+Guardou o livro e o folheto na pasta de couro.
+Guardou a pasta no banco de trás.
+Ligou o carro.
+Roma ficava a duas horas dali.
+A palestra, em dois dias.
+Ele tinha tempo.
+Tempo para decidir se era Edward Atorf
+ou se ainda era o menino de olhos vermelhos
+que só sabia ser ponte.
+
+O sol se pôs.
+Os girassóis fecharam suas pétalas.
+E na estrada para Roma,
+um homem que não sabia seu nome
+E andava sangrando
+Agora a pouco
+Foram milissegundos ou passado distante
+cantarolou uma nota solta,
+sem harmônica, sem plateia, sem razão.
+Era da nota Ré, a reverberação do tempo
+E doeu, nostalgia
+Do jeito bom.
+Do jeito que lembra.
+A euforia dos vencedores
+
+Voltando pelo mesmo caminho
+Com a mente mais clara
+lembranças do seu ser atual presente
+Encaixando-se como uma luva
+A névoa cerebral passando
+Tão clara como a primeira lembrança do existir:
+Mãos na grama a rosa branca, o raio e o trovão.
+O clarão
+O som forte o pulso elétrico no coração.
+Sua mente ficou tão límpida como as águas das praias do Caribe e do nordeste brasileiro,
+Gritou em silêncio:
+ lembrei de tudo!
+Os girassóis agora estavam de costas para o sol poente,
+como crianças que se recusam a dormir.
+Edward dirigia com uma mão só —
+a esquerda, a mesma do corte que sempre existiu.
+A mente, antes um borrão de sonhos e perguntas,
+começava a clarear como um vidro embaçado que alguém limpa de dentro para fora.
+Lembranças.
+Não as do menino andarilho — essas ainda vibravam confusas,
+como um rádio pegando duas estações ao mesmo tempo.
+Mas as lembranças de Edward Atorf.
+O doutor. O pesquisador. O homem do terno escuro.
+
+Elas chegavam devagar,
+em ondas que não doíam, apenas preenchiam:
+a primeira vez que entrou num laboratório — tinha sete anos,
+um microscópio de presente,
+a fascinação pelas células que dançavam.
+A mãe e o pai que o incentivavam a estudar — uma mulher de cabelos grisalhos e olhos castanhos,
+não a do colo noturno, outra mãe, uma mãe de verdade, com nome e endereço.
+A formatura em Bolonha, a tese sobre frequências,
+a noite em que descobriu que o som certo podia regenerar tecidos.
+O primeiro artigo publicado. O reconhecimento. O dinheiro.
+O hotel na Itália. O Maserati. O nome.
+Edward C. Atorf.
+Agora cabia. Agora vestia. Agora respirava.
+Ele sorriu no volante em um passeio da tarde
+O que antes era luva apertada agora era pele.
+Eu existo! pensou.
+Não como sonho. Como carne. Como história. Como diploma.
+O hotel apareceu na curva.
+As colunas de mármore. O manobrista de jaqueta azul.
+O mesmo homem que, horas atrás, lhe entregara as chaves de um mundo novo.
+O carro deslizou suave pelo Valet parking do hotel
+O manobrista lhe orientou
+Edward foi para suíte presidencial.
+A noite italiana caía rápida,
+mas o céu ainda tinha um último fio de luz,
+um clarão que vinha de trás das nuvens.
+O clarão que vinha do céu encontrou
+Clarão que vinha de dentro do eu.
+Um raio — não o trovão ensurdecedor da infância perdida,
+não a advertência divina que o impediu de colher a rosa branca.
+Apenas o clarão.
+Um relâmpago seco, vertical, silencioso.
+Que não rasgou o céu, mas rasgou o tempo.
+E naquela fração de segundo
+
+Dr. Edward Atorf viu.
+Não com os olhos.
+Com a nuca. Com o osso esterno. Com o centro do peito onde a harmônica invisível ainda morava.
+Viu as mãos pequenas espalmadas na grama.
+A grama molhada de orvalho, mas o orvalho não molhava — era de outro mundo, outro tempo.
+A rosa branca. Tão branca que doía de olhar.
+Tão pura que parecia mentira.
+A mão dele — do menino — estendendo-se para tocá-la.
+E o clarão.
+Não trovão.
+Clarão.
+O mesmo clarão.
+O clarão original.
+O que veio antes do trovão.
+O que disse, sem palavras, sem voz:
+"Ainda não. Ainda não. Ainda não."
+
+E então a memória — não a do menino, não a do doutor —
+mas a memória verdadeira,
+a que estava por baixo das duas,
+como um rio subterrâneo que alimenta poços diferentes:
+
+Ele nunca foi andarilho.
+Ele nunca foi doutor.
+Ele era os dois.
+E era mais.
+
+A rosa branca era o ponto de partida.
+O clarão foi a fratura.
+O trovão foi o eco.
+E toda a vida — as ruas, as curas, o caminhão, os hotéis, a medicina, a fama —
+eram apenas alternativas do caminho de voltar àquele instante em que uma criança quase tocou o impossível e foi interrompida não por um castigo, mas por seu destino.
+
+— Lembrei!
+O grito foi em silêncio.
+Apenas seus olhos — agora castanhos, mas que já foram vermelhos — se arregalaram.
+Apenas seu coração disparou.
+O rosto do hóspede ilustre.
+— Sr. Edward Atorf?
+Eu estou bem!
+Acho que preciso de um médico!
+Edward riu.
+Um riso baixo, molhado, com alegria nos cantos da boca.
+— Eu sou o médico!?
+E foi andar pelo hotel, ver pessoas!
+Não como doutor.
+Não como andarilho.
+Como alguém que, pela primeira vez,
+sabia que as duas vidas eram uma só:
+a ponte entre o clarão e a rosa,
+entre a cura e a dor,
+entre som e a nota Ré da harmônica e o silêncio do laboratório no passado.
+No quarto, antes de dormir,
+abriu a pasta de couro.
+Pegou o livro.
+Na página 237, uma tinha anotações,
+com sua própria letra,
+mas que ele não lembrava ter escrito:
+
+"Para o menino que nunca pôde colher a flor.
+Para o doutor que tentou cultivá-la na ciência.
+Para o andarilho que a plantou em cada coração que curou.
+A rosa não se colhe.
+A rosa espalha seu pó de amor que cura."
+
+Edward Frota fechou o livro.
+Deitou-se na cama de lençóis de algodão egípcio.
+E, pela primeira vez em trinta anos,
+dormiu sem sonhar com a grama.
+
+Na manhã seguinte acordou
+Som suave
+Instrumental sem poder identificar os instrumentos
+Vinha do seu aparelho celular
+Revigorava o corpo físico de maneira sutil,
+Como palavras de carinho
+Notas tão suaves como a voz
+O som que não se escuta no mundo
+Só no ventre
+O som invadiu o quarto como uma brisa que não vem do mundo, mas das estrelas.
+Notas que não eram de cordas, nem de metais, nem de harmônica
+eram notas da voz dela.
+Da mãe.
+Mas uma voz transformada em timbre,
+em frequência,
+em abraço sonoro.
+Ele não precisou identificar os instrumentos.
+Os instrumentos eram ela.
+Cada nota uma palavra de carinho que ela nunca disse em voz alta,
+mas que ele gravou,
+um dia,
+num estúdio silencioso,
+com microfones sensíveis demais para a saudade.
+"Filho..." — a nota era um dó sustenido.
+"Querido..." — um mi bemol que doía de tão doce.
+"Estou aqui..." — um Ré perfeito, o mesmo.
+Ré da harmônica,
+o mesmo Ré do mundo.
+O celular vibrava na mesa de cabeceira.
+A tela iluminada mostrava uma foto:
+ela, sorrindo,
+O nome na tela:
+Mãe.
+
+Ele sentou na cama num movimento só,
+como se o corpo tivesse esperado aquele som a vida inteira — Todas as vidas.
+
+— Alô, mãe! Bom dia!
+A voz saiu grossa de sono,
+mas com um nó na garganta que ele nem tentou esconder.
+
+— Bom dia, meu filho querido! — a voz do outro lado era exatamente igual à do timbre,
+mas viva, quente,
+com aquele sotaque de quem ainda faz café coado e pergunta se ele comeu direito.
+— Dormiu bem? Acordou cedo?
+Preparei uma coisa pra você comer quando chegar em casa.
+Você trabalha demais, meu filho.
+
+Ele fechou os olhos.
+Eram lembrança que nunca se foi.
+— Mãe... — ele começou,
+mas não sabia o que dizer.
+Como explicar que ele tinha acabado de voltar de uma vida inteira sem ela?
+Como dizer que ele passou noites em papelão sonhando com o rosto que ela tem e que agora ele podia ver, vívido, na tela do celular,
+
+Os olhos castanhos
+Os cabelos
+— O que foi, filho?
+Já acordou? não se alimentando direito...
+
+Ele riu.
+Só olhou
+Riu de novo.
+Viu seu rosto
+— Não, mãe. Não, estou bem!
+Só... estou com saudade.
+Saudade de casa. Saudade da senhora.
+
+Um silêncio do outro lado.
+Um silêncio que ela preencheu com a respiração
+— Então vem, ué, tire férias
+Quer que seu pai vá te buscar?
+Ele adora uma viagem.
+Só não o deixa dirigir muito rápido,
+Pai.
+Ele tinha pai.
+Uma casa.
+Um quarto com pôster de banda
+Uma vida inteira esperando por ele
+Vivia outras vidas sem ela saber.
+— Não precisa, mãe. Vou quando terminar minhas palestras
+— Isso, filho. Vem logo.
+Desligaram.
+O som suave do despertar voltou a tocar por alguns segundos — a voz dela em notas,
+o amor em frequência — e depois silenciou.
+
+Edward Frota ficou sentado na cama do hotel,
+um homem, PhD, referência mundial,
+e se sentiu, pela primeira vez,
+completo.
+Não porque lembrou do que era,
+Mas porque lembrou como era.
+
+Levantou.
+Abriu a janela.
+Lá embaixo, o cheiro das ruas,
+com seus sinos e seus típicos cafés.
+Mas ele não via o todo, olhava pessoas
+Com suas particularidades e beleza
+
+No banho, cantarolou.
+Não era ciência
+Era uma música que ele nem sabia que sabia —
+aquela que ela cantava para ele quando ele era pequeno e o mundo cabia inteiro nos braços dela.
+Vestiu-se.
+Não de terno.
+Vestiu uma calça jeans, uma camisa branca,
+tênis confortáveis.
+Guardou o livro na pasta.
+Guardou a pasta no carro.
+E antes de dar a partida,
+olhou para o banco do carona vazio.
+A sua vida estava ali.
+Com o som dela, sim.
+E a voz da mãe.
+E a rosa das lembranças,
+que ele nunca pôde colher,
+mas que agora sabia:
+Ele não estava entre mundos.
+Ela estava na realidade.
+Ela estava no mundo que lhe parecia normal.
+Ela estava no "bom dia, meu filho querido".
+
+O Maserati preto deslizou para fora do hotel.
+O manobrista acenou.
+Edward acenou de volta,
+com a mão esquerda
+a mesma que lhe ensinou o que é a dor,
+a mesma que escreveu linhas tortas,
+a mesma que agora segurava o volante por diversão.
+O sol da Itália brilhava.
+E pela primeira vez,
+o menino andarilho,
+o doutor famoso,
+o curador sem nome,
+não estava fugindo de nada.
+Estava feliz.
+E no rádio do carro, que ligou automaticamente e selecionou sua playlist,
+tocava baixinho,
+o som era vibrante como sua vida naquele instante.
+Verdades que saiam do coração em frequência e sintonia perfeita.
+
+A música foi interrompida por uma ligação de vídeo de sua mãe viu seus olhos
+Lembrou quando era uma criança em seu colo
+Veio tudo que viverá até ali.
+Contemplou sua beleza, juventude e vigor: reflexo de suas pesquisas Em desenvolvimento, nanotecnologia biomédica no retardo celular humano
+A tela do celular iluminou o rosto dela.
+E ali, naquele instante suspenso entre o hotel e a estrada,
+Edward Atorf viu o que nenhum livro, nenhuma palestra, nenhum prêmio poderiam explicar.
+Os olhos dela.""",
 }
 
 escolha = st.selectbox("Escolha o que quer ler:", list(capitulos.keys()))
