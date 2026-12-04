@@ -1021,7 +1021,132 @@ O quase nada também e tudo que você tem.
 Era um bom sinal do real.
 Ele sorriu.
 E seguiu.""",
-"Capítulo IX": """COLA AQUI O TEXTO COMPLETO DO CAPÍTULO IX - SR. EDWARD ATORF / ITÁLIA""",
+"Capítulo IX": """Seguiu para fora do hotel e descobriu que estava na Itália
+Foi recebido pelo manobrista que lhe chamou pelo nome:
+Sr. Edward Atorf!
+O nome ativou suas lembranças
+
+Ele parou no mármore frio da entrada.
+O sol da Itália batia nas colunas de pedra
+como se o mundo ali fosse eterno,
+feito de séculos e indiferença.
+
+— Sr. Edward Atorf? — o manobrista repetiu,
+com sotaque que enrolava as palavras
+como massa fresca.
+— O senhor está bem? Quer que eu traga seu carro?
+
+Edward Atorf.
+O nome caiu sobre ele como uma luva que não era sua.
+Apertada. Estranha.
+Mas com um eco distante,
+como algo que um dia ele já tinha ouvido
+em outro tempo, outra vida,
+talvez na ponta da língua de alguém que já curou.
+
+— Sim — respondeu, sem saber se mentia ou lembrava.
+— Traga o carro.
+
+O manobrista assentiu e sumiu pelos fundos do hotel.
+Edward Atorf — ou o menino, ou o
+andarilho, ou quem quer que fosse —
+ficou ali, no meio da calçada de paralelepípedos,
+sentindo o vento italiano tocar seu rosto.
+
+Não era o vento do acaso.
+Era um vento com nome: Tramontana.
+Vento que vem do Norte, seco e frio.
+Que não carrega respostas, só poeira de outras terras.
+
+Ele olhou ao redor.
+Ruas estreitas. Varandas com flores vermelhas.
+Uma praça ali adiante, com uma fonte e crianças correndo.
+O cheiro de café e de mar distante.
+Era bonito. Era antigo.
+Era tudo o que ele nunca teve
+e que agora estava ali, oferecido de bandeja.
+
+Mas por quê?
+
+O carro chegou.
+Um Maserati preto, lustroso como um espelho.
+O manobrista abriu a porta com um gesto ensaiado.
+Edward entrou.
+As mãos no volante, macias, sem calos.
+O banco de couro abraçava seu corpo adulto
+como um abraço que não pede nada em troca.
+
+Ele não sabia dirigir.
+Ou sabia?
+A mão esquerda encontrou a chave de ignição sozinha.
+O pé no acelerador respondeu como se conhecesse o caminho.
+
+Edward Atorf.
+O nome ecoou no para-brisa enquanto o carro deslizava
+pelas ruas de Florença ou Roma ou qualquer cidade
+que tivesse séculos demais para se importar com um homem
+que não sabia quem era.
+
+Ele dirigiu sem destino.
+Passou por pontes, por túneis, por vinhedos.
+Crianças acenaram.
+Mulheres bonitas sorriram.
+Ninguém o ignorou.
+Ninguém o viu como frágil menino de rua.
+O gosto bom de ser e ter o que comer.
+Seria isso o poder que embriaga os homens e mulheres pelo mundo?
+Mas também ninguém o viu como cura.
+Ninguém se aproximou com olhos frágeis.
+Ninguém pediu uma palavra, uma música,
+uma nota ré na harmônica.
+
+Ele era apenas um homem bonito num carro caro,
+em um país estrangeiro, num dia de sol.
+E aquilo, de alguma forma torta,
+doía mais do que a solidão da rua.
+
+"Preferia ser tu invisível, anônimo?"
+enquanto o sol se punha atrás de uma colina toscana.
+"Preferia estar no papelão, com a harmônica,
+com as dores dos outros me consumindo?
+Porque lá tu não sabias o que era, aqui você tem nome!
+Aqui é o agora real, meu tempo!
+
+Parou o carro à beira de uma estrada de terra.
+Desligou o motor.
+O silêncio da sua mente era diferente do silêncio
+das estranhas rodovias que andou
+nas longas madrugadas que ele percorreu.
+Tirou do bolso a pétala branca —
+a única coisa que trouxe do sonho, ou da outra vida, ou do que fosse.
+Ela estava mais viva com suas lembranças agora.
+Quase virando flor.
+
+— Edward Atorf — disse em voz alta,
+saboreando o seu nome, como quem prova um vinho.
+— Eduardo Frota, Kennedy Atorf, Edward Atorf.
+— Edward Atorf!
+E reconheceu o certo, repetiu muitas vezes para não esquecer quem ele era pela primeira vez.
+
+Guardou a flor no bolso, que reviveu com as lembranças.
+Ligou o carro e foi em direção ao hotel por instinto.
+E voltou para a rodovia,
+não porque sabia para onde ia,
+mas porque parar,
+depois de tanto andar,
+era a única coisa que ele nunca aprendeu a fazer.
+
+E lá no fundo do seu ser,
+sentado no banco de couro, se sentia bem
+Os tapetes do veículo,
+envolvido pelo som do motor da Maserati preta,
+foi tomado pela emoção e adrenalina em suas veias. Ouvindo o som de viver, mais que um simples Ré, uma orquestra inteira de sensações.
+
+A harmônica nunca parou de tocar em sua mente.
+Não a de verdade.
+Mas as notas da memória de uma vida.
+E isso, talvez, fosse o suficiente para um recomeço
+para ele não se perder outra vez.""",
 "Capítulo X": """COLA AQUI O TEXTO COMPLETO DO CAPÍTULO X - BERLIM / LONGEVIDADE""",
 }
 
