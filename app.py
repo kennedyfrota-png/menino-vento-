@@ -7,9 +7,235 @@ st.markdown("---")
 capitulos = {
 "Dedicatória": """Dedico esse livro aos meus pais, que em um ato primordial de amor me deram a energia da vida, liberada em consonância e harmonia das notas silenciosas do universo da criação. Obrigado!""",
 "Prefácio": """Um adolescente andarilho de rua pelo mundo que vive de forma atemporal sem entender como nasceu. Não conhece seus pais e sua primeira lembrança de sua infância é quando abre os olhos ver suas mãos pequenas espalmadas na grama e visualiza uma pequena rosa branca e ao tentar pegá-la é interrompido por um relâmpago e ensurdecedor trovão, uma divina interferência para não colher a mesma.""",
-"Capítulo I": """COLA AQUI O TEXTO COMPLETO DO CAPÍTULO I QUE TU ME MANDOU""",
-"Capítulo II": """COLA AQUI O TEXTO COMPLETO DO CAPÍTULO II""",
-"Capítulo III": """COLA AQUI O TEXTO COMPLETO DO CAPÍTULO III""",
+"Capítulo I": """No chão do mundo, sem relógio ou nome,
+um menino-vento que ninguém batizou.
+Suas pegadas não guardam a sombra,
+seu passado é um campo que nunca florou.
+Acordou vivo num dia sem data,
+mãos pequenas na grama, o céu cor de anil.
+Uma rosa branca tremia no orvalho
+como um segredo pronto a se descobrir.
+Foi tocar na pétala – um gesto apenas –
+quando o céu se rasgou em trovão primordial.
+Não era raiva, mas uma lei mais antiga:
+-Não colhas menino, essa flor imortal!
+Desde então vaga entre becos e estradas,
+traz na palma a lembrança de um quase prazer.
+Não envelhece, não fixa morada,
+cada cidade o vê nascer e morrer.
+Dizem que os ventos o trazem à noite,
+que seu choro é a chuva sem explicação.
+Ele só sabe que o tempo não passa,
+e que a rosa branca ainda cresce em vão.
+Sem mãe, sem berço, sem primeiro grito,
+apenas o trovão como uma bronca de pai.
+Caminha no mundo num loop infinito:
+o garoto que nunca pôde, enfim, desabrochar.
+Ele não entende por que sofre, por não saber de onde veio ou pra onde o tempo e os ventos do acaso vão lhe levar.
+
+O menino para no meio da ponte,
+sob um céu que não é seu nem de ninguém.
+Olha o rio que leva folhas e horas
+e pergunta pro vento: De onde é que eu vim?
+O vento só sopra. Não tem resposta?
+Mas ergue poeira. revolve quintais
+de um mundo que não lhe deu certidão.
+Só estradas sem placa, só noite sem sol.
+Ele senta num banco de praça estrangeira,
+rosto lavado de lua e com fé.
+Dentro do peito, um vazio que cresce
+cada vez que uma casa acende para um café.
+-Por que doeu, se nunca tive ninho?
+-Por que busco colo, se nunca me dei?
+Os ventos do acaso o empurram sozinho como um barco que nunca atracou.
+E a resposta é um eco sem parede:
+não se sofre por falta de chão,
+mas por dentro saber, mesmo sem saber,
+que se é feito de estrelas e de um vago som de trovão.
+Ele chora, mas o pranto não molha
+O asfalto, evapora e vira névoa, talvez.
+E o menino segue, sem nunca saber
+se a saudade que tem é de algo que nunca fez.
+Só o que lhe dá um pouco de paz de espírito quando está tocando a sua velha harmônica que ganhou em um sonho das mãos de seu pai.
+Compondo músicas aleatórias que vem e vão na sua cabeça como a sua vida, sem o porquê, nem a razão;
+
+Então deitado olhando o céu nublado dá o tom em Ré no instrumento de mão e canta:
+
+Eu sou apenas um pássaro de olhos vermelhos e penas azuis
+andando apressado em mundo escuros em busca da luz
+
+O mundo é vento, e ele é o eco.
+A harmônica repousa na palma da mão.
+Ele sopra um Ré (D) a nota mais pura
+e o céu nublado vira um clarão.
+Cantando novamente em diferente versão
+
+D G
+Eu sou apenas um pássaro de olhos vermelhos,
+A
+Com penas azuis que o tempo molhou.
+
+Andando apressado por mundos escuros,
+D
+em busca da luz que nunca encontrei.
+
+A música vem sem pedir licença, como a chuva que insiste em molhar o que já está molhado.
+Cada nota é uma esquina sem placa,
+cada verso, um beco sem ter sido andado.
+
+Ele não quer saber de onde vieram as notas,
+nem por que o Ré dói tão certo no peito.
+Só quer que a melodia dure
+o tempo de um soluço perfeito.
+
+E deitado às margens do asfalto, a harmônica nos lábios,
+os olhos fechados sobre o céu que não clareia,
+ele se sente, enfim, sem perguntas.
+Um pássaro azul que a noite nomeia.
+
+Não tenho ninho, não tenho rota,
+mas tenho essa nota que o vento não leva.
+Sou o andarilho que a própria fuga aprova:
+Pois todos querem fugir, quem busca a luz já é um pouco de treva.
+
+O relâmpago e trovão não vem mais.
+A tempestade se vai.
+Só um silêncio manso dos pingos da chuva.
+E ele toca até o último acorde sumir como um sonho.
+Não há paz mais funda que, a de quem aceita:
+não saber é também existir.""",""",
+"Capítulo II": """A multidão passa por ele como um rio que ignora a pedra.
+Ninguém vê o menino de roupas velhas sapatos antigos.
+Olhos vermelhos da tinta transparente das lágrimas.
+Os ternos apressados, os saltos que ecoam,
+nenhum desvio de rota, nenhum olhar de soslaio.
+Ele é um fantasma de carne e osso,
+um vazio que caminha entre vazios maiores.
+Mas eis o mistério que ele nunca pediu para entender:
+os frágeis o enxergam.
+
+— A senhora de cabelo ralo e passo trôpego.
+— O homem que chora sentado no degrau do hospital.
+— O adolescente que foge de casa com a rebeldia debaixo do braço.
+
+Eles param.
+Eles o veem.
+E eles perguntam, sem saber o que perguntam.
+
+O menino então guarda a harmônica.
+Senta no chão,
+E de dentro do peito – onde não há memórias, mas há feridas –
+saem palavras que ele não sabe que são de simplicidade e amor.
+
+Senta aqui. O chão é duro, mas é verdadeiro.
+Não, você não está louco.
+ O mundo é que desaprendeu a sentir.
+Chore! Eu não vou contar pra ninguém. nem pra mim.
+
+E então acontece:
+o frágil respira fundo.
+O doente endireita as costas.
+O adolescente decide voltar para casa e não fugir.
+
+O menino não compreende.
+Não estudou psicologia em Harvard, não leu nenhum manuscrito antigo.
+
+Só sente que, por alguns minutos,
+ele deixa de ser invisível
+para ser um espelho onde o outro se reconhece humano.
+
+Depois eles vão embora.
+Às vezes deixam um pão ou moedas e lágrimas secas na manga de sua camisa,
+um "Deus te abençoe" sem saber se Deus existe.
+
+E ele fica ali, sozinho de novo,
+pensando:
+— Por que eles me veem e os outros não?
+— O que há em mim que os doentes me reconhecem?
+
+O vento sopra. A harmônica chama.
+E ele nunca tem resposta – só o próximo passo,
+só o próximo frágil: no meio da rua; na viela escura; nos bares sem espelho.
+
+Talvez o mistério seja simples demais,
+para que sua cabeça sem passado possa conter:
+ele é a própria fragilidade andando.
+E os doentes, por isso,
+sempre encontram o que são.
+
+Sempre que pensa em fazer uma amizade com uma pessoa humana.
+Elas se curam de suas feridas: psicológicas, físicas e muitas vezes doenças mortais, voltaram as suas rotinas chatas e iguais, e não o veem mais.
+Voltam a ser seres humanos normais""",
+"Capítulo III": """E foi assim, tantas vezes,
+que o menino perdeu a conta.
+Cada encontro era um quase milagre,
+cada despedida, uma ferida surda gritando.
+
+Primeiro vinha a fragilidade:
+olhos fundos, mãos que tremem,
+almas encolhidas como papel usado.
+Ele apenas sentava ao lado.
+Às vezes tocava uma nota solta na harmônica.
+Às vezes ficava em silêncio,
+mas de um jeito que o outro ouvia o seu silêncio.
+
+O tempo passava diferente ali.
+Horas viram minutos,
+minutos viram eternidades de beira de calçada.
+Como um alcoólatra que não ver a hora passar
+E então, sem que ele fizesse esforço,
+a pessoa começava a se recompor
+como um vaso rachado que resolve não quebrar de vez.
+
+— Você me salvou – diziam.
+— Foi você!
+– Eu !? - ele respondia, sem entender e perguntava sem querer.
+
+Mas o pior vinha depois.
+A pessoa curada levantava,
+ajeitava a roupa,
+respirava o ar das rotinas mortas.
+Olhava para ele com um leve franzir de testa,
+como quem tenta lembrar de um sonho na manhã seguinte.
+
+E não o via mais.
+— Você esteve aqui o tempo todo
+– Ele queria gritar.
+— Você me chamou de amigo.
+— Você chorou no meu ombro.
+
+Mas a pessoa já era normal outra vez.
+E os normais não enxergam andarilhos atemporais.
+
+Elas voltavam para o escritório,
+para a mesa posta,
+para o celular que nunca para de tocar.
+E o menino ficava
+com o eco de um quase abraço,
+com o gosto amargo de ter sido,
+um remédio que o próprio doente esquece que tomou.
+
+"Fiz amizade de novo?", perguntava para o vento.
+O vento não respondia.
+Só soprava mais forte,
+como quem diz: "Você não aprende?
+Sua sina é ser ponte, nunca chegada.
+Ser cura, nunca curado.
+Ser visto só por quem ainda não sabe
+que amanhã vai deixar de ver o hoje."
+
+E ele então pegava a harmônica.
+Tocava um Ré maior, era a dor da solidão, mais triste que o seu dom de ser salvação
+E seguia.
+Sempre seguia.
+Porque parar doeria ainda mais
+do que ser esquecido por aqueles
+que um dia chamou de amigos.
+
+Quando isso acontecia, a tristeza lhe invadia a alma, por tamanha ingratidão que não compreendia, e ali depois das lágrimas fechava os olhos vermelhos. A vida tocava as notas da sua trilha sonora sem versão.
+
+A dor de sua alma é o som que movia o tempo, às vezes para frente, às vezes para trás; e quando parava de chorar a música, enxugava as lágrimas com as últimas notas.
+abria os olhos e já estava em outro lugar""",
 "Capítulo IV": """COLA AQUI O TEXTO COMPLETO DO CAPÍTULO IV""",
 "Capítulo V": """COLA AQUI O TEXTO COMPLETO DO CAPÍTULO V""",
 "Capítulo VI": """COLA AQUI O TEXTO COMPLETO DO CAPÍTULO VI - O SONHO""",
@@ -23,4 +249,6 @@ escolha = st.selectbox("Escolha o que quer ler:", list(capitulos.keys()))
 st.markdown(f"## {escolha}")
 st.write(capitulos[escolha])
 st.markdown("---")
-st.markdown("**Fim** 🌹")
+st.markdown("---")
+st.markdown("**Continua... 🍃**")
+st.markdown("Capítulo X de XX")
