@@ -236,8 +236,211 @@ Quando isso acontecia, a tristeza lhe invadia a alma, por tamanha ingratidão qu
 
 A dor de sua alma é o som que movia o tempo, às vezes para frente, às vezes para trás; e quando parava de chorar a música, enxugava as lágrimas com as últimas notas.
 abria os olhos e já estava em outro lugar""",
-"Capítulo IV": """COLA AQUI O TEXTO COMPLETO DO CAPÍTULO IV""",
-"Capítulo V": """COLA AQUI O TEXTO COMPLETO DO CAPÍTULO V""",
+,"Capítulo IV": """E então vinha a tristeza —
+não a leve, que passa com o vento,
+mas a pesada, a que dobra espinha,
+a que faz o menino de olhos vermelhos
+perguntar a própria alma com a mão no peito:
+Por que sempre eu? Por que nunca sou?
+
+Ele tentava não chorar.
+Dizia que era feito de estrada,
+e estrada não chora, só é seca ou molhada.
+Mas a noite é um confessionário sem padre,
+e o asfalto frio acolhe lágrimas de quem não tem colo.
+
+Então, quando a alma já não cabia de dor dentro do peito,
+ele buscava a harmônica —
+não a de tocar para os frágeis, não a de acalmar os outros.
+Buscava a harmonia espiritual secreta, que mora no vácuo, no coração, no Universo, debaixo do peito, entalada na garganta.
+a que ninguém ouve, mas o universo escuta.
+
+E tocava.
+
+As notas saíam soltas, choradas,
+como feridas que resolvem sangrar.
+Era um Ré que não era som,
+era um lamento que não pedia licença.
+E o som — ah, o som —
+Não preenchia o vazio:
+dobrava o vazio sobre si mesmo, como quem não tem um cobertor quente em noite fria.
+
+criava um buraco dentro do âmago,
+e ali, naquela fenda entre o que é, e o que podia ser,
+o tempo tropeçava.
+
+Primeiro as folhas das árvores congelavam no ar.
+Os carros nunca paravam, os motoristas não olhavam as margens da rodovia, só à frente.
+As nuvens desfaziam as imagens do dia de Sol que tinham feito,
+e a chuva caia sem vontade de ir para o céu.
+
+O menino não queria ver nada disso, mas sentia o corpo febril congelar—
+seus olhos vermelhos se fechavam,
+suas pálpebras úmidas de água e lágrimas colavam uma na outra. E sentia.
+Sentia o tempo deslizando como areia entre os dedos lentamente sem dó e não piedade do mísero ser, e era refém,
+em uma ampulheta invisível
+ora escorrendo pra frente,
+ora voltando pelo mesmo ralo.
+
+Três notas da vida para trás:
+ele se via criança de novo, mãos na grama, rosa branca.
+Seis notas da vida para frente:
+ele se via velho num futuro que nunca saberia se ia chegar.
+
+Quando a música morria —
+sempre sorria, porque toda dor tem fim, mesmo a que parece eterna —
+ele enxugava o rosto com as costas da mão, pois na palma esquerda feria a linha da vida
+guardava a harmônica no bolso do casaco roto, e a perdia. Abrindo os olhos.
+
+Nunca era o mesmo lugar
+
+Às vezes, em um albergue que nunca estivera antes.
+Às vezes, um trem balançando em trilhos em um caminho montanhoso.
+Às vezes, uma praia de areia preta ou branca,
+com o mar batendo errado, fora do compasso.
+Às vezes, em banco de praça ou um barco no mar,
+mas sempre era diferente como descer em estação trocada, sem saber onde está.
+neve caindo em pleno agosto,
+flores nascendo na água em pleno luar.
+—Era Vitória Régia!
+Sempre linda a luz da Lua.
+Como um veleiro branco solto ao vento
+Ele não se assustava mais.
+Nada o surpreendia, pois ele
+Já sabia:
+Que a música e a própria dor eram uma chave mestra de mover o tempo.
+Seria o mundo uma partitura no chão? Sem assinatura do compositor?
+Eu sou as notas da canção?
+Duvidava o pequeno coração puro.
+
+Levantava-se.
+Sacudia a poeira do tempo nos ombros.
+E começava a andar de novo.
+
+"Pelo menos", pensava,
+"não estou mais onde doeu.
+— Onde eu estava?
+Não lembrava.
+E isso já é um começo.
+Mesmo que todo começo
+seja só o ensaio de um novo fim.
+
+E os ventos do acaso, que nunca lhe deram resposta,
+sopravam suas costas, agora —
+não para empurrá-lo,
+mas para acompanhá-lo;
+como velhos inimigos que caminham sem saber para onde vão.
+Será uma missão divina de peregrinação?
+Possivelmente, não!
+Apenas "O nada nas mãos", deitado no chão, que cura pessoas.
+O solo pode também forjar carbono em diamantes. – Lembrou-se quando era luz pura.""",
+"Capítulo V": """Ele abria os olhos.
+Lugar novo. Céu novo.
+Mas o corpo — ah, o corpo —
+o corpo lembrava.
+Não era mais só dele, aquele corpo.
+Cada cicatriz visível e invisível que ele colheu dos moribundos
+agora virará espinho na própria carne.
+O câncer que sumiu do peito da senhora
+ardia agora nas costelas do menino.
+A depressão que voou para longe do rapaz
+deitava pesada nos ombros dele,
+como um cobertor de chumbo.
+A ansiedade que ele acalmou com uma canção
+voltava como um cachorro raivoso
+mordendo seu próprio dono.
+
+Ele sabia.
+Já sabia antes de doer.
+Essa era a regra do milagre que ninguém lhe explicou:
+ele tirava a doença dos outros,
+mas elas ficavam um tempo ali.
+Para ele matá-las
+E tirar de dentro de si.
+Como um baú velho com suas traças,
+como um amor que tem que sofrer a ilusão de não ter o outro.
+"Por que?", tentou gritar uma vez.
+A voz saiu rouca, falhada,
+porque até as cordas vocais estavam doendo
+de um nódulo que nunca foi seu.
+Ninguém respondeu.
+Nunca ninguém respondia.
+A nova dimensão era diversão do universo, ela deve ser muda ou talvez só fosse surda, pois não se importa com quem grita de dor.
+Não! Concluiu;
+Só Indiferente como sábios e tolos!
+Para quem pagava o preço da dor?
+Ele tentou tocar a harmônica.
+Dedos doíam. Pulmões não queria o ar.
+A alma sentia o que não se via
+As notas sumiram todas, só o silencio vazio.
+Sem elas não há música.
+Como posso curar?
+Mas como gemido de parto ele tocou para curar-se.
+E o tempo não andava.
+Não voltava, não fugia,
+não tropeçava, não mentia.
+O tempo apenas ficava,
+olhando para ele,
+sentado na beira do nada,
+esperando.
+"Passa!", ele sussurrava para o relógio invisível.
+"Passa logo!"
+Mas o tempo — esse tempo novo, duro, sem graça —
+apenas balançava o dedo.
+como um porteiro de relógio mal-humorado:
+-Só depois que você sentir cada célula que curou!
+E ele sentia.
+Sentia a úlcera do homem que voltou a comer sem medo.
+Sentia a insônia da mulher que aprendeu a dormir.
+Sentia a falta de ar da criança que hoje corre no parque.
+Sentia a solidão do velho que encontrou um amigo.
+Tudo o que ele deu de cura,
+recebia de volta como dor.
+Não era ingratidão.
+Era física.
+Era justiça.
+Era o universo cobrando o frete,
+por algo que ninguém pediu,
+mas que ele entregou mesmo assim.
+
+Às vezes, nos momentos de maiores angústias,
+quando o corpo juntava todas as dores
+numa só sinfonia de agonia, na orquestra sinfônica da vida,
+ele levava a harmônica aos lábios sangrando.
+Tocava para avisa-lo que ainda respirava.
+Não para mudar o tempo.
+Sabia que não adiantava.
+Aqui, o tempo era muro, não era rio,
+Com águas mansas que refrigeram o corpo e alma.
+Era o pó quase princípio do fim.
+Soprava para aliviar.
+Só isso.
+Só para que, por um segundo,
+cada célula doesse um pouquinho menos.
+Tocava notas que não eram Ré nem mi,
+eram apenas menos,
+menos,
+menos.
+E o mundo não mudava de lugar.
+Ele continuava ali,
+nesse país sem nome,
+nessa dimensão sem mapas,
+com o corpo que era dele e de tantos outros,
+esperando o tempo fazer o que só o tempo faz: passar, ainda que a conta gotas.
+
+"Um dia", ele pensava,
+quando a febre dava trégua,
+"um dia a conta vai fechar.
+Um dia não vai ter mais ninguém para curar.
+Ou não vai ter mais nada em mim
+para doer."
+Até lá,
+só restava a música,
+a dor,
+e o chão duro
+onde ele se deitava
+para caber inteiro no próprio limite de meses ou anos que se passavam.
+De não ser o seu ser puro.""",
 "Capítulo VI": """COLA AQUI O TEXTO COMPLETO DO CAPÍTULO VI - O SONHO""",
 "Capítulo VII": """COLA AQUI O TEXTO COMPLETO DO CAPÍTULO VII - UM DIA DIFERENTE""",
 "Capítulo VIII": """COLA AQUI O TEXTO COMPLETO DO CAPÍTULO VIII - NOS BRAÇOS DA MÃE / HOTEL""",
