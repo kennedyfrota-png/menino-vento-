@@ -441,7 +441,110 @@ e o chão duro
 onde ele se deitava
 para caber inteiro no próprio limite de meses ou anos que se passavam.
 De não ser o seu ser puro.""",
-"Capítulo VI": """COLA AQUI O TEXTO COMPLETO DO CAPÍTULO VI - O SONHO""",
+"Capítulo VI": """O Sonho alivia a dor, mas a dor não me deixa sonhar!
+
+Dormia na rua e passava muito frio e calor naquela cidade linda e aconchegante há tempos pensava em viajar como clandestino em carroceria de caminhão, resolveu se arriscar. chovia muito, e sua salvação foi um saco arroz que encontrou, com suas dores e ilusões entrou no saco, em posição fetal dormiu.
+Sonhou com o amor e carinho de sua mãe que não lembrava do rosto. Assim o frio na carne e nos ossos ia saindo as dores dos outros que ainda estava em seu corpo, para ser visível de novo e ter novos amigos para curar
+
+Ele se enrolava como um casulo,
+como se quisesse nascer de novo,
+mas sem saber de que ventre.
+O lajão de ferro era sua cama, o céu seu teto, e a chuva seu cobertor. o chão em movimento no veloz veículo, sem saber onde ia, como as respostas que nunca teve.
+Quando o ir era a única opção de quem não tinha nada.
+Porque o acaso é um motorista sem rota.
+O caminho de muitos que foram levando seus tripés e não voltaram com seus pés.
+Escuro, frio, apertado
+Cheirando a arroz velho a ser pilado, o diesel, fumaça da descarga
+Dormia encolhido, escondido de si mesmo. mas sentiu que não era o fim. Braços ou era asas a lhe proteger.
+Não por escolha, era sua guarda pessoal que estava ali — por memória da carne ou do espirito.
+Era fraqueza, sofrimento ou fortaleza?
+
+Quando a carne tá fraca o corpo lembrava o que a mente é também espírito.
+Esquecera a dor para dormir:
+Sonhou, que estava em casa;
+um colo quente, um cheiro de leite,
+uma mão que pousava na testa antes da febre. Mãe!
+Ele não lembrava seu rosto.
+Mas a posição fetal —
+joelhos no peito, braços cruzados,
+como quem ainda espera ser enrolado num pano —
+era sua oração sem Zeus,
+seu altar sem pranto.
+
+"Algum dia alguém me embalou assim",
+pensava antes para o sono chegar.
+E essa certeza, vaga como névoa,
+era mais mãe do que qualquer retrato.
+
+Lá dentro, na carroceria que rangia,
+as dores dos outros despertavam.
+O câncer doía no osso.
+A depressão pesava no peito.
+A ansiedade fazia o saco tremer
+como um bicho assustado.
+
+Ele não gritava.
+Já tinha aprendido:
+gritar só gasta o pouco de ar que resta.
+Apertava os olhos vermelhos sem lágrimas.
+Respirava fundo.
+E deixava a dor passar por ele
+como um trem passa por uma estação vazia.
+
+"Vai passar", sussurrava para si mesmo,
+na cadência do motor.
+"Vai passar, vai passar, vai passar."
+
+E passou.
+Não rápido, não fácil,
+mas passou.
+Cada solavanco do caminhão
+era um pouco da dor que se soltava,
+cada curva fechada
+era um pedaço de doença que caía pela estrada fora.
+
+Quando o caminhão parou,
+ele saía do saco como quem nasce de novo.
+Trêmulo. Dolorido. Molhado.
+Mas mais leve.
+
+A dor da tristeza não estava mais com ele.
+Só a saudade de sua mãe que estava ali em seus sonhos e seus sonhos na cidade que não lhe deu opção.
+As dores dos outros, essas ficaram pelo caminho,
+enterradas em postos de gasolina,
+perdidas em lombadas,
+esquecidas em balanças de rodovia.
+No milagre do brilho do rubi ou nas ervas que os loucos gostavam.
+Ele se esticava ainda com frio
+Olhava as mãos — agora limpas, agora só suas.
+E sabia:
+"Estou visível de novo."
+
+E então voltava a andar.
+Não para qualquer lugar,
+apenas para frente.
+Porque logo, logo,
+algum frágil o veria,
+algum doente o chamaria,
+e o ciclo recomeçaria.
+
+Ele aceitava o destino sem murmurar ou reclamar.
+Não com alegria, mas com a paz de quem sabe:
+sua sina era ser a cura de quem tem dor, remédio.
+ponte entre a dor e a cura,
+um garoto que lembrava do rosto da mãe
+mas que, por isso mesmo,
+aprendeu a maternar o mundo inteiro.
+
+E no fundo do bolso roto,
+a harmônica esperava.
+Sempre esperava.
+Para a próxima canção,
+para a próxima cura,
+para a próxima vez que ele precisasse
+lembrar, na posição fetal,
+que mesmo sem rosto,
+o amor existe.""",
 "Capítulo VII": """COLA AQUI O TEXTO COMPLETO DO CAPÍTULO VII - UM DIA DIFERENTE""",
 "Capítulo VIII": """COLA AQUI O TEXTO COMPLETO DO CAPÍTULO VIII - NOS BRAÇOS DA MÃE / HOTEL""",
 "Capítulo IX": """COLA AQUI O TEXTO COMPLETO DO CAPÍTULO IX - SR. EDWARD ATORF / ITÁLIA""",
