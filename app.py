@@ -129,7 +129,7 @@ saem palavras que ele não sabe que são de simplicidade e amor.
 
 Senta aqui. O chão é duro, mas é verdadeiro.
 Não, você não está louco.
- O mundo é que desaprendeu a sentir.
+O mundo é que desaprendeu a sentir.
 Chore! Eu não vou contar pra ninguém. nem pra mim.
 
 E então acontece:
@@ -307,4 +307,16 @@ Sempre linda a luz da Lua.
 Como um veleiro branco solto ao vento
 Ele não se assustava mais.
 Nada o surpreendia, pois ele
-Já
+Já tinha visto tudo isso antes, e seguia em frente com sua harmônica no bolso.""",
+"Capítulo V": """Continua... Em breve você vai ler o Capítulo V aqui.""",
+"Capítulo VI": """Continua... Em breve você vai ler o Capítulo VI aqui.""",
+"Capítulo VII": """Continua... Em breve você vai ler o Capítulo VII aqui.""",
+"Capítulo VIII": """Continua... Em breve você vai ler o Capítulo VIII aqui.""",
+"Capítulo IX": """Continua... Em breve você vai ler o Capítulo IX aqui.""",
+"Capítulo X": """Continua... Em breve você vai ler o Capítulo X aqui."""
+}
+
+escolha = st.selectbox("Escolha o capítulo:", list(capitulos.keys()))
+st.markdown("---")
+st.header(escolha)
+st.markdown(capitulos[escolha])
