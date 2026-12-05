@@ -415,7 +415,29 @@ e o chão duro
 onde ele se deitava
 para caber inteiro no próprio limite de meses ou anos que se passavam.
 De não ser o seu ser puro.""",
-"Capítulo VI": """Continua... Em breve você vai ler o Capítulo VI aqui.""",
+"Capítulo VI": """O Sonho alivia a dor, mas a dor não me deixa sonhar!
+
+Dormia na rua e passava muito frio e calor naquela cidade linda e aconchegante há tempos pensava em viajar como clandestino em carroceria de caminhão, resolveu se arriscar. chovia muito, e sua salvação foi um saco arroz que encontrou, com suas dores e ilusões entrou no saco, em posição fetal dormiu.
+Sonhou com o amor e carinho de sua mãe que não lembrava do rosto. Assim o frio na carne e nos ossos ia saindo as dores dos outros que ainda estava em seu corpo, para ser visível de novo e ter novos amigos para curar
+
+Ele se enrolava como um casulo,
+como se quisesse nascer de novo,
+mas sem saber de que ventre.
+O lajão de ferro era sua cama, o céu seu teto, e a chuva seu cobertor. o chão em movimento no veloz veículo, sem saber onde ia, como as respostas que nunca teve.
+Quando o ir era a única opção de quem não tinha nada.
+Porque o acaso é um motorista sem rota.
+O caminho de muitos que foram levando seus tripés e não voltaram com seus pés.
+Escuro, frio, apertado
+Cheirando a arroz velho a ser pilado, o diesel, fumaça da descarga
+Dormia encolhido, escondido de si mesmo. mas sentiu que não era o fim. Braços ou era asas a lhe proteger.
+Não por escolha, era sua guarda pessoal que estava ali — por memória da carne ou do espirito.
+Era fraqueza, sofrimento ou fortaleza?
+
+Quando a carne tá fraca o corpo lembrava o que a mente é também espírito.
+Esquecera a dor para dormir:
+Sonhou, que estava em casa;
+um colo quente, um cheiro de leite,
+uma mão que pousava na testa antes da febre.""",
 "Capítulo VII": """Continua... Em breve você vai ler o Capítulo VII aqui.""",
 "Capítulo VIII": """Continua... Em breve você vai ler o Capítulo VIII aqui.""",
 "Capítulo IX": """Continua... Em breve você vai ler o Capítulo IX aqui.""",
