@@ -308,7 +308,113 @@ Como um veleiro branco solto ao vento
 Ele não se assustava mais.
 Nada o surpreendia, pois ele
 Já tinha visto tudo isso antes, e seguia em frente com sua harmônica no bolso.""",
-"Capítulo V": """Continua... Em breve você vai ler o Capítulo V aqui.""",
+"Capítulo V": """Ele abria os olhos.
+Lugar novo. Céu novo.
+Mas o corpo — ah, o corpo —
+o corpo lembrava.
+Não era mais só dele, aquele corpo.
+Cada cicatriz visível e invisível que ele colheu dos moribundos
+agora virará espinho na própria carne.
+O câncer que sumiu do peito da senhora
+ardia agora nas costelas do menino.
+A depressão que voou para longe do rapaz
+deitava pesada nos ombros dele,
+como um cobertor de chumbo.
+A ansiedade que ele acalmou com uma canção
+voltava como um cachorro raivoso
+mordendo seu próprio dono.
+
+Ele sabia.
+Já sabia antes de doer.
+Essa era a regra do milagre que ninguém lhe explicou:
+ele tirava a doença dos outros,
+mas elas ficavam um tempo ali.
+Para ele matá-las
+E tirar de dentro de si.
+Como um baú velho com suas traças,
+como um amor que tem que sofrer a ilusão de não ter o outro.
+"Por que?", tentou gritar uma vez.
+A voz saiu rouca, falhada,
+porque até as cordas vocais estavam doendo
+de um nódulo que nunca foi seu.
+Ninguém respondeu.
+Nunca ninguém respondia.
+A nova dimensão era diversão do universo, ela deve ser muda ou talvez só fosse surda, pois não se importa com quem grita de dor.
+Não! Concluiu;
+Só Indiferente como sábios e tolos!
+Para quem pagava o preço da dor?
+Ele tentou tocar a harmônica.
+Dedos doíam. Pulmões não queria o ar.
+A alma sentia o que não se via
+As notas sumiram todas, só o silencio vazio.
+Sem elas não há música.
+Como posso curar?
+Mas como gemido de parto ele tocou para curar-se.
+E o tempo não andava.
+Não voltava, não fugia,
+não tropeçava, não mentia.
+O tempo apenas ficava,
+olhando para ele,
+sentado na beira do nada,
+esperando.
+"Passa!", ele sussurrava para o relógio invisível.
+"Passa logo!"
+Mas o tempo — esse tempo novo, duro, sem graça —
+apenas balançava o dedo.
+como um porteiro de relógio mal-humorado:
+-Só depois que você sentir cada célula que curou!
+E ele sentia.
+Sentia a úlcera do homem que voltou a comer sem medo.
+Sentia a insônia da mulher que aprendeu a dormir.
+Sentia a falta de ar da criança que hoje corre no parque.
+Sentia a solidão do velho que encontrou um amigo.
+Tudo o que ele deu de cura,
+recebia de volta como dor.
+Não era ingratidão.
+Era física.
+Era justiça.
+Era o universo cobrando o frete,
+por algo que ninguém pediu,
+mas que ele entregou mesmo assim.
+
+Às vezes, nos momentos de maiores angústias,
+quando o corpo juntava todas as dores
+numa só sinfonia de agonia, na orquestra sinfônica da vida,
+ele levava a harmônica aos lábios sangrando.
+Tocava para avisa-lo que ainda respirava.
+Não para mudar o tempo.
+Sabia que não adiantava.
+Aqui, o tempo era muro, não era rio,
+Com águas mansas que refrigeram o corpo e alma.
+Era o pó quase princípio do fim.
+Soprava para aliviar.
+Só isso.
+Só para que, por um segundo,
+cada célula doesse um pouquinho menos.
+Tocava notas que não eram Ré nem mi,
+eram apenas menos,
+menos,
+menos.
+E o mundo não mudava de lugar.
+Ele continuava ali,
+nesse país sem nome,
+nessa dimensão sem mapas,
+com o corpo que era dele e de tantos outros,
+esperando o tempo fazer o que só o tempo faz: passar, ainda que a conta gotas.
+
+"Um dia", ele pensava,
+quando a febre dava trégua,
+"um dia a conta vai fechar.
+Um dia não vai ter mais ninguém para curar.
+Ou não vai ter mais nada em mim
+para doer."
+Até lá,
+só restava a música,
+a dor,
+e o chão duro
+onde ele se deitava
+para caber inteiro no próprio limite de meses ou anos que se passavam.
+De não ser o seu ser puro.""",
 "Capítulo VI": """Continua... Em breve você vai ler o Capítulo VI aqui.""",
 "Capítulo VII": """Continua... Em breve você vai ler o Capítulo VII aqui.""",
 "Capítulo VIII": """Continua... Em breve você vai ler o Capítulo VIII aqui.""",
