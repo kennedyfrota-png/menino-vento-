@@ -1,4 +1,4 @@
-import streamlit as st
+streamlit run app.py --server.port $PORT --server.address 0.0.0.0
 st.set_page_config(page_title="Menino Vento - Por Kennedy Frota", page_icon="🍃")
 st.title("🍃 Menino Vento")
 st.subheader("Por Kennedy Frota")
