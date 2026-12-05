@@ -718,8 +718,8 @@ Agora ele só queria
 sentir o lenço da senhora
 e o sangue que era dele,
 só dele,
-pela primeira vez.""",
-"Capítulo VIII": """Ficou olhando para o lenço branco.
+pela primeira vez.
+Ficou olhando para o lenço branco.
 O seu sangue e desmaiou.
 Voltou no tempo
 Sem precisar tocar a harmônica
