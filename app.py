@@ -822,7 +822,65 @@ O quase nada também e tudo que você tem.
 Era um bom sinal do real.
 Ele sorriu.
 E seguiu.""",
-"Capítulo IX": """Continua... Em breve você vai ler o Capítulo IX aqui.""",
+"Capítulo IX": """Seguiu para fora do hotel e descobriu que estava na Itália
+Foi recebido pelo manobrista que lhe chamou pelo nome:
+Sr. Edward Atorf!
+O nome ativou suas lembranças
+
+Ele parou no mármore frio da entrada.
+O sol da Itália batia nas colunas de pedra
+como se o mundo ali fosse eterno,
+feito de séculos e indiferença.
+
+— Sr. Edward Atorf ? — o manobrista repetiu,
+com sotaque que enrolava as palavras
+como massa fresca.
+— O senhor está bem? Quer que eu traga seu carro?
+
+Edward Atorf.
+O nome caiu sobre ele como uma luva que não era sua.
+Apertada. Estranha.
+Mas com um eco distante,
+como algo que um dia ele já tinha ouvido
+em outro tempo, outra vida,
+talvez na ponta da língua de alguém que já curou.
+
+— Sim — respondeu, sem saber se mentia ou lembrava.
+— Traga o carro.
+
+O manobrista assentiu e sumiu pelos fundos do hotel.
+Edward Atorf — ou o menino, ou o
+andarilho, ou quem quer que fosse —
+ficou ali, no meio da calçada de paralelepípedos,
+sentindo o vento italiano tocar seu rosto.
+
+Não era o vento do acaso.
+Era um vento com nome: Tramontana.
+Vento que vem do Norte, seco e frio.
+Que não carrega respostas, só poeira de outras terras.
+
+Ele olhou ao redor.
+Ruas estreitas. Varandas com flores vermelhas.
+Uma praça ali adiante, com uma fonte e crianças correndo.
+O cheiro de café e de mar distante.
+Era bonito. Era antigo.
+Era tudo o que ele nunca teve
+e que agora estava ali, oferecido de bandeja.
+
+Mas por quê?
+
+O carro chegou.
+Um Maserati preto, lustroso como um espelho.
+O manobrista abriu a porta com um gesto ensaiado.
+Edward entrou.
+As mãos no volante, macias, sem calos.
+O banco de couro abraçava seu corpo adulto
+como um abraço que não pede nada em troca.
+
+Ele não sabia dirigir.
+Ou sabia?
+A mão esquerda encontrou a chave de ignição sozinha.
+O pé no acelerador respondeu como se conhecesse o caminho.""",
 "Capítulo X": """Continua... Em breve você vai ler o Capítulo X aqui."""
 }
 
