@@ -438,7 +438,88 @@ Esquecera a dor para dormir:
 Sonhou, que estava em casa;
 um colo quente, um cheiro de leite,
 uma mão que pousava na testa antes da febre.""",
-"Capítulo VII": """Continua... Em breve você vai ler o Capítulo VII aqui.""",
+"Capítulo VII": """Mãe!
+Ele não lembrava seu rosto.
+Mas a posição fetal —
+joelhos no peito, braços cruzados,
+como quem ainda espera ser enrolado num pano —
+era sua oração sem Zeus,
+seu altar sem pranto.
+
+"Algum dia alguém me embalou assim",
+pensava antes para o sono chegar.
+E essa certeza, vaga como névoa,
+era mais mãe do que qualquer retrato.
+
+Lá dentro, na carroceria que rangia,
+as dores dos outros despertavam.
+O câncer doía no osso.
+A depressão pesava no peito.
+A ansiedade fazia o saco tremer
+como um bicho assustado.
+
+Ele não gritava.
+Já tinha aprendido:
+gritar só gasta o pouco de ar que resta.
+Apertava os olhos vermelhos sem lágrimas.
+Respirava fundo.
+E deixava a dor passar por ele
+como um trem passa por uma estação vazia.
+
+"Vai passar", sussurrava para si mesmo,
+na cadência do motor.
+"Vai passar, vai passar, vai passar."
+
+E passou.
+Não rápido, não fácil,
+mas passou.
+Cada solavanco do caminhão
+era um pouco da dor que se soltava,
+cada curva fechada
+era um pedaço de doença que caía pela estrada fora.
+
+Quando o caminhão parou,
+ele saía do saco como quem nasce de novo.
+Trêmulo. Dolorido. Molhado.
+Mas mais leve.
+
+A dor da tristeza não estava mais com ele.
+Só a saudade de sua mãe que estava ali em seus sonhos e seus sonhos na cidade que não lhe deu opção.
+As dores dos outros, essas ficaram pelo caminho,
+enterradas em postos de gasolina,
+perdidas em lombadas,
+esquecidas em balanças de rodovia.
+No milagre do brilho do rubi ou nas ervas que os loucos gostavam.
+Ele se esticava ainda com frio
+Olhava as mãos — agora limpas, agora só suas.
+E sabia:
+"Estou visível de novo."
+
+E então voltava a andar.
+Não para qualquer lugar,
+apenas para frente.
+Porque logo, logo,
+algum frágil o veria,
+algum doente o chamaria,
+e o ciclo recomeçaria.
+
+Ele aceitava o destino sem murmurar ou reclamar.
+Não com alegria, mas com a paz de quem sabe:
+sua sina era ser a cura de quem tem dor, remédio.
+ponte entre a dor e a cura,
+um garoto que lembrava do rosto da mãe
+mas que, por isso mesmo,
+aprendeu a maternar o mundo inteiro.
+
+E no fundo do bolso roto,
+a harmônica esperava.
+Sempre esperava.
+Para a próxima canção,
+para a próxima cura,
+para a próxima vez que ele precisasse
+lembrar, na posição fetal,
+que mesmo sem rosto,
+o amor existe.""",
 "Capítulo VIII": """Continua... Em breve você vai ler o Capítulo VIII aqui.""",
 "Capítulo IX": """Continua... Em breve você vai ler o Capítulo IX aqui.""",
 "Capítulo X": """Continua... Em breve você vai ler o Capítulo X aqui."""
