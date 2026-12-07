@@ -3,8 +3,8 @@ from flask import Flask, request
 
 app = Flask(__name__)
 
-CAPA =
-"https://raw.githubusercontent.com/kennedyfrota-png/menino-vento-/main/capa.jpg"
+CAPA = ""
+
 capitulos = {
 "Dedicatória": """Dedico esse livro aos meus pais, que em um ato primordial de amor me deram a energia da vida, liberada em consonância e harmonia das notas silenciosas do universo da criação. Obrigado!""",
 "Prefácio": """Um adolescente andarilho de rua pelo mundo que vive de forma atemporal sem entender como nasceu. Não conhece seus pais e sua primeira lembrança de sua infância é quando abre os olhos ver suas mãos pequenas espalmadas na grama e visualiza uma pequena rosa branca e ao tentar pegá-la é interrompido por um relâmpago e ensurdecedor trovão, uma divina interferência para não colher a mesma.""",
