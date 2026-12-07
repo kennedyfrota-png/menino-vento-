@@ -1298,8 +1298,23 @@ def index():
     <style>body{{background:#000;color:#fff;font-family:Arial;text-align:center;padding:15px}} .texto{{font-size:{tamanho}px;line-height:1.6;text-align:left;max-width:700px;margin:20px auto;white-space:pre-line}} .btn{{display:inline-block;background:#333;color:#fff;padding:12px 18px;border-radius:10px;text-decoration:none;font-size:22px;margin:5px;border:none;cursor:pointer}} .play{{background:#e60000;font-size:28px;padding:15px 35px;border-radius:50px}} .stop{{background:#555;font-size:20px;padding:12px 25px;border-radius:50px}}</style></head>
     <body>{capa_html}<h2>{titulo}</h2><button class="btn play" onclick="ler()">▶ PLAY</button><button class="btn stop" onclick="parar()">■ PARAR</button><div class="texto" id="texto">{texto}</div><a class="btn" href="/?p={anterior}&f={tamanho}">◀️</a><a class="btn" href="/?p={pagina}&f={tamanho-2}">-</a><a class="btn" href="/?p={pagina}&f={tamanho+2}">+</a><a class="btn" href="/?p={proximo}&f={tamanho}">▶️</a><p>Página {pagina+1} de {len(titulos)}</p>
     <script>
-    function ler(){{ speechSynthesis.cancel(); let t=document.getElementById('texto').innerText; let u=new SpeechSynthesisUtterance(t); u.lang='pt-BR'; u.rate=0.95; speechSynthesis.speak(u); }}
-    function parar(){{ speechSynthesis.cancel(); }}
+    let partes = [];
+    let indice = 0;
+    function ler(){{
+        speechSynthesis.cancel();
+        let t = document.getElementById('texto').innerText;
+        partes = t.match(/[\\s\\S]{{1,180}}(?:\\s|$)/g) || [t];
+        indice = 0;
+        falarParte();
+    }}
+    function falarParte(){{
+        if(indice >= partes.length) return;
+        let u = new SpeechSynthesisUtterance(partes[indice]);
+        u.lang = 'pt-BR'; u.rate = 0.95;
+        u.onend = function(){{ indice++; falarParte(); }};
+        speechSynthesis.speak(u);
+    }}
+    function parar(){{ speechSynthesis.cancel(); indice = 9999; }}
     </script>
     </body></html>
     """
