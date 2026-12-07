@@ -3,7 +3,7 @@ from flask import Flask, request
 
 app = Flask(__name__)
 
-CAPA = ""
+CAPA = "https://raw.githubusercontent.com/kennedyfrota-png/menino-vento-/main/twister.jpg"
 
 capitulos = {
 "Dedicatória": """Dedico esse livro aos meus pais, que em um ato primordial de amor me deram a energia da vida, liberada em consonância e harmonia das notas silenciosas do universo da criação. Obrigado!""",
