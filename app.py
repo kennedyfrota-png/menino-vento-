@@ -1294,8 +1294,13 @@ def index():
     proximo = min(len(titulos)-1, pagina+1)
     return f"""
     <html><head><meta name="viewport" content="width=device-width, initial-scale=1">
-    <style>body{{background:#000;color:#fff;font-family:Arial;text-align:center;padding:15px}} img{{width:100%;max-width:420px;border-radius:10px}} .texto{{font-size:{tamanho}px;line-height:1.6;text-align:left;max-width:700px;margin:20px auto}} .btn{{display:inline-block;background:#333;color:#fff;padding:12px 18px;border-radius:10px;text-decoration:none;font-size:22px;margin:5px}} .play{{background:#e60000;font-size:28px;padding:15px 35px;border-radius:50px}}</style></head>
-    <body><img src="{CAPA}"><h2>{titulo}</h2><a class="btn play" href="/?p={pagina}&f={tamanho}">▶ PLAY</a><div class="texto">{texto}</div><a class="btn" href="/?p={anterior}&f={tamanho}">◀️</a><a class="btn" href="/?p={pagina}&f={tamanho-2}">-</a><a class="btn" href="/?p={pagina}&f={tamanho+2}">+</a><a class="btn" href="/?p={proximo}&f={tamanho}">▶️</a><p>Página {pagina+1} de {len(titulos)}</p></body></html>
+    <style>body{{background:#000;color:#fff;font-family:Arial;text-align:center;padding:15px}} .texto{{font-size:{tamanho}px;line-height:1.6;text-align:left;max-width:700px;margin:20px auto;white-space:pre-line}} .btn{{display:inline-block;background:#333;color:#fff;padding:12px 18px;border-radius:10px;text-decoration:none;font-size:22px;margin:5px;border:none;cursor:pointer}} .play{{background:#e60000;font-size:28px;padding:15px 35px;border-radius:50px}} .stop{{background:#555;font-size:20px;padding:12px 25px;border-radius:50px}}</style></head>
+    <body><h2>{titulo}</h2><button class="btn play" onclick="ler()">▶ PLAY</button><button class="btn stop" onclick="parar()">■ PARAR</button><div class="texto" id="texto">{texto}</div><a class="btn" href="/?p={anterior}&f={tamanho}">◀️</a><a class="btn" href="/?p={pagina}&f={tamanho-2}">-</a><a class="btn" href="/?p={pagina}&f={tamanho+2}">+</a><a class="btn" href="/?p={proximo}&f={tamanho}">▶️</a><p>Página {pagina+1} de {len(titulos)}</p>
+    <script>
+    function ler(){{ speechSynthesis.cancel(); let t=document.getElementById('texto').innerText; let u=new SpeechSynthesisUtterance(t); u.lang='pt-BR'; u.rate=0.95; speechSynthesis.speak(u); }}
+    function parar(){{ speechSynthesis.cancel(); }}
+    </script>
+    </body></html>
     """
 
 if __name__ == "__main__":
