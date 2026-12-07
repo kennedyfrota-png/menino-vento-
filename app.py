@@ -1,9 +1,100 @@
-import os
+import fitz
 from flask import Flask, request
 
 app = Flask(__name__)
 
 CAPA = "https://raw.githubusercontent.com/kennedyfrota-png/menino-vento-/main/twister.jpg"
+
+# ABRE O PDF E PEGA LINHA POR LINHA
+doc = fitz.open("livro.pdf")
+texto_total = ""
+for pagina in doc:
+    texto_total += pagina.get_text() + "\n"
+
+# SEPARA EM LINHAS E LIMPA LINHA VAZIA
+linhas = [l for l in texto_total.split("\n") if l.strip() != ""]
+
+# CORTA DE 12 EM 12 LINHAS - NÃO APAGA NADA
+LINHAS_POR_PAGINA = 12
+paginas = []
+for i in range(0, len(linhas), LINHAS_POR_PAGINA):
+    paginas.append(linhas[i:i+LINHAS_POR_PAGINA])
+
+print(f"Total de linhas: {len(linhas)} - Total de páginas de 12 linhas: {len(paginas)}")
+
+@app.route("/")
+def ler_livro():
+    try:
+        p = int(request.args.get("p", 0))
+    except:
+        p = 0
+    try:
+        f = int(request.args.get("f", 22))
+    except:
+        f = 22
+    p = max(0, min(p, len(paginas)-1))
+    anterior = max(0, p-1)
+    proximo = min(len(paginas)-1, p+1)
+
+    # Junta as 12 linhas dessa página
+    corpo = "<br><br>".join(paginas[p])
+
+    # Capa só aparece na primeira página
+    capa_html = f'<img style="width:100%;max-height:320px;object-fit:cover;display:block;" src="{CAPA}">' if p == 0 else ""
+
+    return f"""
+    <html><head><meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+    body{{background:#fdf6e3; margin:0; font-family:Georgia;}}
+    .box{{padding:18px; max-width:700px; margin:auto;}}
+    h1{{font-size:24px; text-align:center;}}
+    .texto{{font-size:{f}px; line-height:1.7; text-align:justify;}}
+    .btn{{display:inline-block; background:#2e7d32; color:white; padding:12px 16px; margin:4px; border-radius:10px; text-decoration:none; font-size:20px; border:none;}}
+    .btn2{{background:#c62828;}}
+    .centro{{text-align:center;}}
+    </style></head>
+    <body>
+    {capa_html}
+    <div class="box">
+    <h1>O MENINO VENTO</h1>
+    <div class="centro">
+    <button class="btn" onclick="ler()">▶️ LER</button>
+    <button class="btn btn2" onclick="parar()">⏹️ PARAR</button>
+    </div>
+    <div class="texto" id="texto">{corpo}</div>
+    <div class="centro">
+    <a class="btn" onclick="parar()" href="/?p={anterior}&f={f}">◀️</a>
+    <a class="btn" href="/?p={p}&f={f-2}">A-</a>
+    <a class="btn" href="/?p={p}&f={f+2}">A+</a>
+    <a class="btn" onclick="parar()" href="/?p={proximo}&f={f}">▶️</a>
+    </div>
+    <p class="centro">Página {p+1} de {len(paginas)} - 12 linhas por página</p>
+    </div>
+    <script>
+    let falan = window.speechSynthesis;
+    let wakeLock = null;
+    async function manterTelaAcesa(){{
+        try{{ wakeLock = await navigator.wakeLock.request('screen'); }}catch(e){{}}
+    }}
+    function ler(){{
+        parar();
+        manterTelaAcesa();
+        let t = document.getElementById('texto').innerText;
+        let u = new SpeechSynthesisUtterance(t);
+        u.lang = 'pt-BR'; u.rate = 0.95;
+        u.onend = function(){{ if(wakeLock){{ wakeLock.release(); wakeLock=null; }} }};
+        falan.speak(u);
+    }}
+    function parar(){{
+        falan.cancel();
+        if(wakeLock){{ wakeLock.release(); wakeLock=null; }}
+    }}
+    </script>
+    </body></html>
+    """
+
+if __name__ == "__main__":
+    app.run(host="0.0.0.0", port=5000)
 
 capitulos = {
 "Dedicatória": """Dedico esse livro aos meus pais, que em um ato primordial de amor me deram a energia da vida, liberada em consonância e harmonia das notas silenciosas do universo da criação. Obrigado!""",
